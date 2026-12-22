@@ -1,0 +1,12 @@
+Group,About To Sleep,At Risk,Cannot Lose Them,Champions,Hibernating Customers,Lost Customers,Loyal,Need Attention,New Customers,Potential Loyalist,Promising
+About To Sleep,14,0,0,0,3,0,0,0,2,5,0
+At Risk,0,0,0,48,0,0,22,29,0,45,22
+Cannot Lose Them,0,0,0,34,0,0,0,8,0,1,5
+Champions,0,40,11,0,0,0,0,0,0,0,0
+Hibernating Customers,3,0,0,0,8,0,0,2,25,40,5
+Lost Customers,0,0,0,0,0,0,0,0,20,3,11
+Loyal,0,20,2,0,1,0,39,11,0,0,0
+Need Attention,1,12,3,0,4,0,5,16,0,7,4
+New Customers,8,0,0,0,43,59,0,0,16,0,0
+Potential Loyalist,3,18,2,0,36,3,0,3,0,16,2
+Promising,0,15,12,0,17,15,0,0,0,1,4

@@ -1,0 +1,237 @@
+{
+  "provenance": {
+    "lines": 30182,
+    "lines_by_source": {
+      "edition_2024": 10192,
+      "replay": 9996,
+      "classic": 9994
+    },
+    "post2017_lines": 20188,
+    "post2017_identical_to_classic_line": 20009,
+    "post2017_identical_share": 0.9911,
+    "sales_2018_2020_minus_four_years_earlier": {
+      "2018": 0.0,
+      "2019": 0.0,
+      "2020": 0.0
+    },
+    "sales_2017": 733215.26,
+    "sales_2021": 1227255.47,
+    "sales_2021_minus_2017": 494040.21,
+    "lines_2021_minus_2017": 2051,
+    "budget_2021": 639665.88,
+    "budget_2022": 1288618.24,
+    "achievement_by_year": {
+      "2014": 0.968,
+      "2015": 0.925,
+      "2016": 1.233,
+      "2017": 1.146,
+      "2018": 0.629,
+      "2019": 0.925,
+      "2020": 1.233,
+      "2021": 1.919,
+      "2022": 0.367,
+      "2023": 1.236,
+      "2024": 1.157
+    },
+    "budget_repeats": {
+      "2019=2015": true,
+      "2020=2016": true,
+      "2021=2017": true
+    }
+  },
+  "traffic": {
+    "conversion_min": 0.0094,
+    "conversion_max": 0.0101,
+    "visits_per_order_overall": 101.9,
+    "corr_daily_orders_traffic": 0.908
+  },
+  "team_rfm": {
+    "customers": 804,
+    "reproduced": 804,
+    "recipe": "R = days from last order to 2025-01-05; F = order lines; M = sales; each scored pd.qcut(x, 5, labels=[1..5]) ascending",
+    "median_recency_by_team_segment": {
+      "Lost Customers": 17.0,
+      "Cannot Lose Them": 22.0,
+      "At Risk": 34.0,
+      "Hibernating Customers": 41.0,
+      "About To Sleep": 79.0,
+      "Loyal": 95.0,
+      "Need Attention": 96.0,
+      "Potential Loyalist": 132.0,
+      "Champions": 193.0,
+      "New Customers": 241.5,
+      "Promising": 351.5
+    },
+    "overall_median_recency": 81.0,
+    "lost_customers": 34,
+    "lost_max_recency_days": 32,
+    "champions": 51,
+    "champions_min_recency_days": 109,
+    "segment_changes_fixing_recency_only": 643,
+    "segment_changes_fixing_recency_and_frequency": 691,
+    "lines_per_order": 2.0,
+    "corr_F_lines_vs_orders": 0.832
+  },
+  "kpi_workbook": {
+    "customers_in_two_types": 793,
+    "customers_in_two_types_share": 0.9863,
+    "pie_line_shares": {
+      "Key Value": 0.201,
+      "Key Retention": 0.2,
+      "General Development": 0.143,
+      "General Win-Back": 0.141,
+      "General Value": 0.107,
+      "General Retention": 0.106,
+      "Key Win-Back": 0.053,
+      "Key Development": 0.049
+    },
+    "customer_share_per_F_score": {
+      "1": 0.111,
+      "2": 0.192,
+      "3": 0.143,
+      "4": 0.302,
+      "5": 0.252
+    },
+    "customer_share_per_M_score": {
+      "1": 0.133,
+      "2": 0.159,
+      "3": 0.167,
+      "4": 0.208,
+      "5": 0.333
+    },
+    "segment_invariant_to_today": true,
+    "R_of_most_recent_order_on_audit_date": 722,
+    "clv_as_built": 8608.13,
+    "sales_per_customer": 8608.13,
+    "budget_efficiency_pct_by_year": {
+      "2014": 9.91,
+      "2015": 12.12,
+      "2016": 16.56,
+      "2017": 14.61,
+      "2018": 6.44,
+      "2019": 12.12,
+      "2020": 16.56,
+      "2021": 22.69,
+      "2022": 4.81,
+      "2023": 16.64,
+      "2024": 14.88
+    },
+    "days_since_last_negative_values": 100,
+    "days_since_last_customers": 804,
+    "no_discount_ratio_overall": 0.5285,
+    "orders_all_full_price_share": 0.4103,
+    "full_price_to_discounted_orders": 0.6958,
+    "return_rate_kpi_workbook": 0.0588,
+    "max_quantity_per_line": 14,
+    "high_volume_no_discount_lines": 0
+  },
+  "final_workbook": {
+    "return_rate_cells": 33,
+    "return_rate_min": 1.0,
+    "return_rate_max": 1.0,
+    "true_return_rate": 0.0588,
+    "returned_orders": 888,
+    "order_tile_counts_lines": 30182,
+    "distinct_orders": 15091,
+    "top_F_quintile_customer_share": 0.1754,
+    "top_F_quintile_bar_share": 0.3219,
+    "negative_profit_subcategories": {
+      "Bookcases": {
+        "profit": -10577.19,
+        "returned_profit": 342.9,
+        "rate": -0.0324
+      },
+      "Supplies": {
+        "profit": -3549.59,
+        "returned_profit": 361.97,
+        "rate": -0.102
+      },
+      "Tables": {
+        "profit": -53204.17,
+        "returned_profit": -3141.21,
+        "rate": 0.059
+      }
+    }
+  },
+  "basket": {
+    "orders_all": 15091,
+    "orders_classic": 5009,
+    "single_subcategory_orders_share": 0.5319,
+    "largest_diagonal_cell": {
+      "subcategory": "Binders",
+      "orders": 3963
+    },
+    "pairs": 136,
+    "pairs_q_below_0_05_classic": 1,
+    "pairs_p_below_0_05_classic": 11,
+    "pairs_q_below_0_05_all_copies": 29,
+    "lift_range_classic": [
+      0.239,
+      1.664
+    ],
+    "top10_by_count_classic": [
+      {
+        "pair": "Binders + Paper",
+        "orders": 275,
+        "lift": 0.879,
+        "q": 0.137
+      },
+      {
+        "pair": "Binders + Phones",
+        "orders": 199,
+        "lift": 0.931,
+        "q": 0.761
+      },
+      {
+        "pair": "Binders + Storage",
+        "orders": 199,
+        "lift": 0.975,
+        "q": 0.981
+      },
+      {
+        "pair": "Binders + Furnishings",
+        "orders": 198,
+        "lift": 0.859,
+        "q": 0.137
+      },
+      {
+        "pair": "Paper + Storage",
+        "orders": 178,
+        "lift": 0.963,
+        "q": 0.981
+      },
+      {
+        "pair": "Furnishings + Paper",
+        "orders": 177,
+        "lift": 0.849,
+        "q": 0.137
+      },
+      {
+        "pair": "Paper + Phones",
+        "orders": 175,
+        "lift": 0.904,
+        "q": 0.623
+      },
+      {
+        "pair": "Accessories + Binders",
+        "orders": 161,
+        "lift": 0.853,
+        "q": 0.199
+      },
+      {
+        "pair": "Accessories + Paper",
+        "orders": 153,
+        "lift": 0.896,
+        "q": 0.623
+      },
+      {
+        "pair": "Art + Binders",
+        "orders": 150,
+        "lift": 0.781,
+        "q": 0.015
+      }
+    ],
+    "corr_count_vs_lift_classic": -0.121,
+    "corr_count_vs_popularity_product_classic": 0.992
+  }
+}

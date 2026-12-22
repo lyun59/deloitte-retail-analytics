@@ -1,0 +1,29 @@
+subcategory_id,category_id,subcategory_name
+C01S01,C01,Women's Clothing
+C01S02,C01,Men's Clothing
+C01S03,C01,Children's Clothing
+C01S04,C01,Accessories
+C02S01,C02,Skincare
+C02S02,C02,Makeup
+C02S03,C02,Perfume
+C02S04,C02,Hair Care
+C03S01,C03,Smartphones
+C03S02,C03,Computers
+C03S03,C03,Audio
+C03S04,C03,Home Appliances
+C04S01,C04,Furniture
+C04S02,C04,Kitchenware
+C04S03,C04,Bedding
+C04S04,C04,Home Decor
+C05S01,C05,Restaurants
+C05S02,C05,Cafes
+C05S03,C05,Desserts
+C05S04,C05,Supermarket
+C06S01,C06,Sportswear
+C06S02,C06,Sports Equipment
+C06S03,C06,Outdoor Gear
+C06S04,C06,Fitness
+C07S01,C07,Fine Jewelry
+C07S02,C07,Fashion Jewelry
+C07S03,C07,Luxury Watches
+C07S04,C07,Accessories

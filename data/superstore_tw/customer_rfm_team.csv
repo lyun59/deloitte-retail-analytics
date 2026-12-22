@@ -1,0 +1,805 @@
+CustomerID,CustomerName,R,F,M,R_,F_,M_,RFM,Group
+AA-10315,Alex Avila,190,33,16690.68,4,3,5,435,Loyal
+AA-10375,Allen Armold,25,45,3169.1700000000005,1,4,2,142,At Risk
+AA-10480,Andrew Allen,265,36,5371.535999999999,5,3,3,533,Potential Loyalist
+AA-10645,Anna Andreadi,61,54,15260.804999999997,3,4,5,345,Loyal
+AB-10015,Aaron Bergman,422,18,2658.4680000000003,5,1,1,511,New Customers
+AB-10060,Adam Bellavance,60,54,23266.86,3,4,5,345,Loyal
+AB-10105,Adrian Barton,47,60,43420.713,2,5,5,255,At Risk
+AB-10150,Aimee Bixby,47,36,2900.1300000000006,2,3,2,232,Hibernating Customers
+AB-10165,Alan Barnes,16,44,3442.6980000000003,1,4,2,142,At Risk
+AB-10255,Alejandro Ballentine,172,42,2743.5959999999995,4,4,1,441,Potential Loyalist
+AB-10600,Ann Blume,56,24,4547.585999999999,2,2,2,222,Hibernating Customers
+AC-10420,Alyssa Crouse,238,15,2777.3999999999996,5,1,2,512,New Customers
+AC-10450,Amy Cox,17,27,16583.538,1,2,5,125,At Risk
+AC-10615,Ann Chong,12,54,7613.058000000002,1,4,3,143,At Risk
+AC-10660,Anna Chung,288,18,1971.948,5,1,1,511,New Customers
+AD-10180,Alan Dominguez,35,36,18320.64,2,3,5,235,At Risk
+AF-10870,Art Ferguson,47,48,6158.724,2,4,3,243,At Risk
+AF-10885,Art Foster,422,21,2584.6949999999997,5,1,1,511,New Customers
+AG-10270,Alejandro Grove,107,46,7886.181999999999,3,4,3,343,Need Attention
+AG-10300,Aleksandra Gannaway,124,15,1102.644,4,1,1,411,New Customers
+AG-10330,Alex Grayson,14,27,1982.916,1,2,1,121,Lost Customers
+AG-10390,Allen Goldenen,120,24,602.8349999999999,4,2,1,421,New Customers
+AG-10495,Andrew Gjertsen,84,63,7070.565000000001,3,5,3,353,Potential Loyalist
+AG-10525,Andy Gerbode,851,27,4365.1140000000005,5,2,2,522,Promising
+AG-10675,Anna Gayman,103,45,10467.1188,3,4,4,344,Loyal
+AG-10765,Anthony Garverick,83,15,511.752,3,1,1,311,New Customers
+AG-10900,Arthur Gainer,102,63,13532.391,3,5,5,355,Loyal
+AH-10030,Aaron Hawkins,18,33,5234.1,1,3,3,133,At Risk
+AH-10075,Adam Hart,40,60,9751.011,2,5,4,254,At Risk
+AH-10120,Adrian Hane,66,48,5206.542,3,4,3,343,Need Attention
+AH-10195,Alan Haines,61,24,4762.356,3,2,2,322,Hibernating Customers
+AH-10210,Alan Hwang,12,39,14416.032000000001,1,3,5,135,At Risk
+AH-10465,Amy Hunt,236,24,7486.174800000001,5,2,3,523,Promising
+AH-10585,Angele Hood,27,15,2215.512,1,1,1,111,Lost Customers
+AH-10690,Anna Häberlin,417,69,23664.882,5,5,5,555,Champions
+AI-10855,Arianne Irving,19,54,13127.358,1,4,5,145,At Risk
+AJ-10780,Anthony Jacobs,81,45,14602.032000000003,3,4,5,345,Loyal
+AJ-10795,Anthony Johnson,172,63,13504.172999999997,4,5,5,455,Champions
+AJ-10945,Ashley Jarboe,91,30,5517.719999999998,3,2,3,323,Potential Loyalist
+AJ-10960,Astrea Jones,80,15,1887.7440000000001,3,1,1,311,New Customers
+AM-10360,Alice McCarthy,34,36,2442.0359999999996,2,3,1,231,Hibernating Customers
+AM-10705,Anne McFarland,168,66,16992.066000000003,4,5,5,455,Champions
+AO-10810,Anthony O'Donnell,508,3,483.84000000000003,5,1,1,511,New Customers
+AP-10720,Anne Pryor,47,57,4915.662,2,5,2,252,At Risk
+AP-10915,Arthur Prichep,104,93,9970.668,3,5,4,354,Loyal
+AR-10345,Alex Russell,117,17,3184.742,4,1,2,412,New Customers
+AR-10405,Allen Rosenblatt,131,21,6708.383999999999,4,1,3,413,Promising
+AR-10510,Andrew Roberts,20,21,794.5920000000001,1,1,1,111,Lost Customers
+AR-10540,Andy Reiter,12,27,19825.344,1,2,5,125,At Risk
+AR-10570,Anemone Ratner,541,6,264.45,5,1,1,511,New Customers
+AR-10825,Anthony Rawles,64,39,13570.008000000002,3,3,5,335,Loyal
+AS-10045,Aaron Smayling,94,30,9152.076,3,2,4,324,Need Attention
+AS-10090,Adam Shillingsburg,34,75,9765.930000000002,2,5,4,254,At Risk
+AS-10135,Adrian Shami,47,9,176.45999999999998,2,1,1,211,Hibernating Customers
+AS-10225,Alan Schoenberger,28,39,12782.351999999999,1,3,4,134,At Risk
+AS-10240,Alan Shonely,198,39,1753.8239999999998,4,3,1,431,Potential Loyalist
+AS-10285,Alejandro Savely,25,24,9642.707999999999,1,2,4,124,At Risk
+AS-10630,Ann Steele,98,36,2500.1940000000004,3,3,1,331,About To Sleep
+AT-10435,Alyssa Tate,27,27,3515.4419999999996,1,2,2,122,Hibernating Customers
+AT-10735,Annie Thurman,19,48,11495.591999999997,1,4,4,144,Cannot Lose Them
+AW-10840,Anthony Witt,26,24,1948.1280000000002,1,2,1,121,Lost Customers
+AW-10930,Arthur Wiediger,52,48,8558.904,2,4,4,244,At Risk
+AY-10555,Andy Yotov,20,30,1491.0420000000001,1,2,1,121,Lost Customers
+AZ-10750,Annie Zypern,166,36,4866.053999999999,4,3,2,432,Potential Loyalist
+BB-10990,Barry Blumstein,111,24,2233.02,4,2,1,421,New Customers
+BB-11545,Brenda Bowman,34,60,20297.184,2,5,5,255,At Risk
+BC-11125,Becky Castell,208,54,8801.028,4,4,4,444,Loyal
+BD-11320,Bill Donatelli,39,57,17155.563000000006,2,5,5,255,At Risk
+BD-11500,Bradley Drucker,41,30,13233.729,2,2,5,225,At Risk
+BD-11560,Brendan Dodson,284,12,961.6200000000001,5,1,1,511,New Customers
+BD-11605,Brian Dahlen,103,62,9909.812999999998,3,5,4,354,Loyal
+BD-11620,Brian DeCherney,75,24,4614.33,3,2,2,322,Hibernating Customers
+BD-11635,Brian Derr,15,15,1747.9380000000003,1,1,1,111,Lost Customers
+BD-11725,Bruce Degenhardt,99,30,4579.5,3,2,2,322,Hibernating Customers
+BD-11770,Bryan Davis,334,30,1975.3980000000001,5,2,1,521,Promising
+BE-11335,Bill Eplett,125,27,12614.028,4,2,4,424,Promising
+BE-11410,Bobby Elias,104,15,6784.314,3,1,3,313,Promising
+BE-11455,Brad Eason,260,39,5182.955999999999,5,3,2,532,Potential Loyalist
+BF-10975,Barbara Fisher,97,39,1799.394,3,3,1,331,About To Sleep
+BF-11005,Barry Franz,45,30,4001.64,2,2,2,222,Hibernating Customers
+BF-11020,Barry Französisch,80,63,8665.518,3,5,4,354,Loyal
+BF-11080,Bart Folk,31,18,818.85,1,1,1,111,Lost Customers
+BF-11170,Ben Ferrer,22,91,20246.087999999996,1,5,5,155,Cannot Lose Them
+BF-11215,Benjamin Farhat,71,24,4755.486,3,2,2,322,Hibernating Customers
+BF-11275,Beth Fritzler,63,12,2375.97,3,1,1,311,New Customers
+BG-11035,Barry Gonzalez,34,36,8396.844,2,3,4,234,At Risk
+BG-11695,Brooke Gillingham,42,24,5622.516,2,2,3,223,Hibernating Customers
+BG-11740,Bruce Geld,63,21,3019.068,3,1,2,312,About To Sleep
+BG-18435,Bruce Galang,7,12,609.88,1,1,1,111,Lost Customers
+BH-11710,Brosina Hoffman,29,72,18766.053,1,5,5,155,Cannot Lose Them
+BK-11260,Berenike Kampe,83,48,1977.414,3,4,1,341,Potential Loyalist
+BM-11140,Becky Martin,314,48,35368.89,5,4,5,545,Champions
+BM-11575,Brendan Murry,106,30,2424.4860000000003,3,2,1,321,About To Sleep
+BM-11650,Brian Moss,39,87,21882.555,2,5,5,255,At Risk
+BM-11785,Bryan Mills,224,42,4016.5260000000003,4,4,2,442,Potential Loyalist
+BN-11470,Brad Norvell,30,18,795.888,1,1,1,111,Lost Customers
+BN-11515,Bradley Nguyen,15,51,4378.032,1,4,2,142,At Risk
+BO-11350,Bill Overfelt,143,36,8048.183999999999,4,3,3,433,Potential Loyalist
+BO-11425,Bobby Odegard,81,6,392.49,3,1,1,311,New Customers
+BP-11050,Barry Pond,89,21,2950.26,3,1,2,312,About To Sleep
+BP-11095,Bart Pistole,23,64,8234.962,1,5,4,154,Cannot Lose Them
+BP-11155,Becky Pak,95,33,5093.5830000000005,3,3,2,332,Hibernating Customers
+BP-11185,Ben Peterman,7,54,11027.582999999999,1,4,4,144,Cannot Lose Them
+BP-11230,Benjamin Patterson,45,18,3544.4700000000003,2,1,2,212,Hibernating Customers
+BP-11290,Beth Paige,18,48,7425.4710000000005,1,4,3,143,At Risk
+BS-11365,Bill Shonely,565,27,31504.959,5,2,5,525,Promising
+BS-11380,Bill Stewart,34,39,11663.502,2,3,4,234,At Risk
+BS-11590,Brendan Sweed,41,30,7364.784000000001,2,2,3,223,Hibernating Customers
+BS-11665,Brian Stugart,589,33,9864.33,5,3,4,534,Need Attention
+BS-11755,Bruce Stewart,7,42,7687.145999999999,1,4,3,143,At Risk
+BS-11800,Bryan Spruell,271,24,2848.29,5,2,2,522,Promising
+BT-11305,Beth Thompson,343,27,7702.968,5,2,3,523,Promising
+BT-11395,Bill Tyler,308,30,6559.839000000002,5,2,3,523,Promising
+BT-11440,Bobby Trafton,567,21,1811.628,5,1,1,511,New Customers
+BT-11485,Brad Thomas,666,9,1245.588,5,1,1,511,New Customers
+BT-11530,Bradley Talbott,97,30,8053.476,3,2,3,323,Potential Loyalist
+BT-11680,Brian Thompson,26,60,9590.256000000001,1,5,4,154,Cannot Lose Them
+BV-11245,Benjamin Venier,341,42,4569.819,5,4,2,542,Potential Loyalist
+BW-11065,Barry Weirich,218,9,1156.5480000000002,4,1,1,411,New Customers
+BW-11110,Bart Watters,127,51,14251.073999999999,4,4,5,445,Champions
+BW-11200,Ben Wallace,209,30,5215.218,4,2,3,423,Potential Loyalist
+CA-11965,Carol Adams,102,30,11369.1684,3,2,4,324,Need Attention
+CA-12055,Cathy Armstrong,408,30,5039.1720000000005,5,2,2,522,Promising
+CA-12265,Christina Anderson,62,51,7944.861600000001,3,4,3,343,Need Attention
+CA-12310,Christine Abelman,19,33,4265.862,1,3,2,132,Hibernating Customers
+CA-12775,Cynthia Arntzen,126,51,9124.697999999999,4,4,4,444,Loyal
+CB-12025,Cassandra Brandow,53,78,18228.416999999998,2,5,5,255,At Risk
+CB-12415,Christy Brittain,32,36,5847.6,1,3,3,133,At Risk
+CB-12535,Claudia Bergmann,203,57,12739.3665,4,5,4,454,Champions
+CC-12100,Chad Cunningham,464,39,5312.835,5,3,3,533,Potential Loyalist
+CC-12145,Charles Crestani,112,33,7414.950000000001,4,3,3,433,Potential Loyalist
+CC-12220,Chris Cortes,26,66,11740.253999999999,1,5,4,154,Cannot Lose Them
+CC-12370,Christopher Conant,49,33,36387.216,2,3,5,235,At Risk
+CC-12430,Chuck Clark,6,63,10347.052,1,5,4,154,Cannot Lose Them
+CC-12475,Cindy Chapman,45,39,4978.314,2,3,2,232,Hibernating Customers
+CC-12550,Clay Cheatham,33,12,341.496,2,1,1,211,Hibernating Customers
+CC-12610,Corey Catlett,40,36,7621.893,2,3,3,233,Hibernating Customers
+CC-12670,Craig Carreira,35,42,6809.1045,2,4,3,243,At Risk
+CC-12685,Craig Carroll,805,36,8562.345000000001,5,3,4,534,Need Attention
+CD-11920,Carlos Daly,46,27,6101.904,2,2,3,223,Hibernating Customers
+CD-11980,Carol Darley,60,18,1919.298,3,1,1,311,New Customers
+CD-12280,Christina DeMoss,48,39,3616.752,2,3,2,232,Hibernating Customers
+CD-12790,Cynthia Delaney,406,45,5582.196000000001,5,4,3,543,Loyal
+CG-12040,Catherine Glotzbach,55,27,2713.4039999999995,2,2,1,221,About To Sleep
+CG-12520,Claire Gute,345,15,3446.3400000000006,5,1,2,512,New Customers
+CH-12070,Cathy Hwang,697,12,4611.7080000000005,5,1,2,512,New Customers
+CJ-11875,Carl Jackson,372,3,49.56,5,1,1,511,New Customers
+CJ-12010,Caroline Jumper,195,60,33494.92199999999,4,5,5,455,Champions
+CK-12205,Chloris Kastensmidt,45,96,9464.564999999999,2,5,4,254,At Risk
+CK-12325,Christine Kargatis,126,36,8835.962999999998,4,3,4,434,Need Attention
+CK-12595,Clytie Kelty,49,75,7118.25,2,5,3,253,At Risk
+CK-12760,Cyma Kinney,88,42,4746.327,3,4,2,342,Potential Loyalist
+CL-11890,Carl Ludwig,112,21,3786.0420000000004,4,1,2,412,New Customers
+CL-12565,Clay Ludtke,290,84,32641.637999999995,5,5,5,555,Champions
+CL-12700,Craig Leslie,111,24,7060.758,4,2,3,423,Potential Loyalist
+CM-11815,Candace McMahon,137,30,5021.664,4,2,2,422,New Customers
+CM-11935,Carlos Meador,714,12,1696.176,5,1,1,511,New Customers
+CM-12115,Chad McGuire,14,21,4984.83,1,1,2,112,Lost Customers
+CM-12160,Charles McCrossin,32,21,7599.942,1,1,3,113,Cannot Lose Them
+CM-12190,Charlotte Melton,14,21,4425.432,1,1,2,112,Lost Customers
+CM-12235,Chris McAfee,392,24,6917.136,5,2,3,523,Promising
+CM-12385,Christopher Martinez,43,30,26862.059999999998,2,2,5,225,At Risk
+CM-12445,Chuck Magee,443,27,863.97,5,2,1,521,Promising
+CM-12655,Corinna Mitchell,33,30,19018.6728,2,2,5,225,At Risk
+CM-12715,Craig Molinari,1041,39,11953.357199999999,5,3,4,534,Need Attention
+CP-12085,Cathy Prescott,88,42,16206.761999999999,3,4,5,345,Loyal
+CP-12340,Christine Phan,166,45,17664.824999999997,4,4,5,445,Champions
+CR-12580,Clay Rozendal,63,18,6446.556,3,1,3,313,Promising
+CR-12625,Corey Roper,477,12,1427.7,5,1,1,511,New Customers
+CR-12730,Craig Reiter,84,18,4801.65,3,1,2,312,About To Sleep
+CR-12820,Cyra Reiten,91,21,4193.617200000001,3,1,2,312,About To Sleep
+CS-11845,Cari Sayre,97,24,3836.8619999999996,3,2,2,322,Hibernating Customers
+CS-11860,Cari Schnelling,168,21,1612.896,4,1,1,411,New Customers
+CS-11950,Carlos Soltero,31,66,9109.641,1,5,4,154,Cannot Lose Them
+CS-12130,Chad Sievert,496,21,2653.9200000000005,5,1,1,511,New Customers
+CS-12175,Charles Sheldon,238,24,2533.374,5,2,1,521,Promising
+CS-12250,Chris Selesnick,32,84,8262.648000000001,1,5,4,154,Cannot Lose Them
+CS-12355,Christine Sundaresam,12,66,9606.486,1,5,4,154,Cannot Lose Them
+CS-12400,Christopher Schild,8,42,10955.5755,1,4,4,144,Cannot Lose Them
+CS-12460,Chuck Sachs,33,18,1651.9320000000002,2,1,1,211,Hibernating Customers
+CS-12490,Cindy Schnelling,431,27,3231.6855,5,2,2,522,Promising
+CS-12505,Cindy Stewart,64,27,17070.164999999997,3,2,5,325,Need Attention
+CT-11995,Carol Triggs,102,66,10987.414,3,5,4,354,Loyal
+CV-12295,Christina VanderZanden,260,39,8491.884,5,3,4,534,Need Attention
+CV-12805,Cynthia Voltz,11,57,7110.9408,1,5,3,153,At Risk
+CW-11905,Carl Weiss,28,33,3409.7760000000003,1,3,2,132,Hibernating Customers
+CY-12745,Craig Yedwab,66,33,8700.078,3,3,4,334,Need Attention
+Co-12640,Corey-Lock,556,24,3900.2279999999996,5,2,2,522,Promising
+DA-13450,Dianna Arnett,359,24,470.28,5,2,1,521,Promising
+DB-12910,Daniel Byrd,27,36,6514.797,1,3,3,133,At Risk
+DB-12970,Darren Budd,247,42,8517.6816,5,4,4,544,Champions
+DB-13060,Dave Brooks,22,39,13594.938,1,3,5,135,At Risk
+DB-13120,David Bremer,54,42,8919.282,2,4,4,244,At Risk
+DB-13210,Dean Braden,15,63,6997.731000000001,1,5,3,153,At Risk
+DB-13270,Deborah Brumfield,59,39,13967.691,3,3,5,335,Loyal
+DB-13360,Dennis Bolton,270,18,3244.3979999999997,5,1,2,512,New Customers
+DB-13405,Denny Blanton,150,54,7098.068,4,4,3,443,Need Attention
+DB-13555,Dorothy Badders,113,42,11726.408399999998,4,4,4,444,Loyal
+DB-13615,Doug Bickford,39,33,5967.150000000001,2,3,3,233,Hibernating Customers
+DB-13660,Duane Benoit,18,30,3465.6060000000007,1,2,2,122,Hibernating Customers
+DC-12850,Dan Campbell,43,54,10008.504,2,4,4,244,At Risk
+DC-13285,Debra Catini,29,21,3523.8540000000003,1,1,2,112,Lost Customers
+DD-13570,Dorothy Dickinson,47,27,808.626,2,2,1,221,About To Sleep
+DE-13255,Deanra Eno,725,27,7652.621999999998,5,2,3,523,Promising
+DF-13135,David Flashing,706,18,7171.602,5,1,3,513,Promising
+DG-13300,Deirdre Greer,38,24,9587.454000000002,2,2,4,224,At Risk
+DH-13075,Dave Hallsten,283,69,14798.615999999998,5,5,5,555,Champions
+DH-13675,Duane Huffman,782,33,3129.288,5,3,2,532,Potential Loyalist
+DJ-13420,Denny Joy,644,15,6037.5599999999995,5,1,3,513,Promising
+DJ-13510,Don Jones,54,39,7505.064,2,3,3,233,Hibernating Customers
+DJ-13630,Doug Jacobs,18,24,10069.194,1,2,4,124,At Risk
+DK-12835,Damala Kotsonis,27,81,9769.439999999999,1,5,4,154,Cannot Lose Them
+DK-12895,Dana Kaydos,51,45,12846.528,2,4,5,245,At Risk
+DK-12985,Darren Koutras,13,24,5061.120000000001,1,2,2,122,Hibernating Customers
+DK-13090,Dave Kipp,48,39,7951.671000000002,2,3,3,233,Hibernating Customers
+DK-13150,David Kendrick,16,15,2393.496,1,1,1,111,Lost Customers
+DK-13225,Dean Katz,16,57,14407.181999999999,1,5,5,155,Cannot Lose Them
+DK-13375,Dennis Kane,25,69,9955.458,1,5,4,154,Cannot Lose Them
+DL-12865,Dan Lawera,106,42,4509.336,3,4,2,342,Potential Loyalist
+DL-12925,Daniel Lacy,63,42,9816.599999999999,3,4,4,344,Loyal
+DL-13315,Delfina Latchford,28,51,4374.773999999999,1,4,2,142,At Risk
+DL-13330,Denise Leinenbach,63,24,1755.06,3,2,1,321,About To Sleep
+DL-13495,Dionis Lloyd,82,36,10617.965999999997,3,3,4,334,Need Attention
+DM-12955,Dario Medina,120,27,3966.102,4,2,2,422,New Customers
+DM-13015,Darrin Martin,63,60,19035.308999999997,3,5,5,355,Loyal
+DM-13345,Denise Monton,28,39,12223.416000000001,1,3,4,134,At Risk
+DM-13525,Don Miller,488,30,4130.375999999999,5,2,2,522,Promising
+DN-13690,Duane Noonan,223,33,6419.370000000001,4,3,3,433,Potential Loyalist
+DO-13435,Denny Ordway,139,39,3900.0945,4,3,2,432,Potential Loyalist
+DO-13645,Doug O'Connell,32,35,4577.927999999999,1,3,2,132,Hibernating Customers
+DP-13000,Darren Powers,132,51,3151.908,4,4,2,442,Potential Loyalist
+DP-13105,Dave Poirier,12,42,6645.006,1,4,3,143,At Risk
+DP-13165,David Philippe,818,12,3175.848,5,1,2,512,New Customers
+DP-13390,Dennis Pardue,365,42,16442.172000000002,5,4,5,545,Champions
+DR-12880,Dan Reichenbach,9,72,19584.102,1,5,5,155,Cannot Lose Them
+DR-12940,Daniel Raglin,56,39,25052.603999999996,2,3,5,235,At Risk
+DS-13030,Darrin Sayre,99,57,5286.639,3,5,3,353,Potential Loyalist
+DS-13180,David Smith,29,60,8645.4384,1,5,4,154,Cannot Lose Them
+DV-13045,Darrin Van Huff,25,27,3358.449,1,2,2,122,Hibernating Customers
+DV-13465,Dianna Vittorini,35,45,10024.761,2,4,4,244,At Risk
+DW-13195,David Wiener,75,27,3242.2529999999997,3,2,2,322,Hibernating Customers
+DW-13480,Dianna Wilson,223,33,15814.884,4,3,5,435,Loyal
+DW-13540,Don Weiss,104,27,1032.2400000000002,3,2,1,321,About To Sleep
+DW-13585,Dorothy Wardle,248,30,3614.562,5,2,2,522,Promising
+Dl-13600,Dorris liebe,125,18,2266.806,4,1,1,411,New Customers
+Dp-13240,Dean percer,90,87,21596.283000000003,3,5,5,355,Loyal
+EA-14035,Erin Ashbrook,158,75,8540.115,4,5,4,454,Champions
+EB-13705,Ed Braxton,54,36,10934.934,2,3,4,234,At Risk
+EB-13750,Edward Becker,41,60,9708.941999999997,2,5,4,254,At Risk
+EB-13840,Ellis Ballard,96,24,13074.383999999998,3,2,5,325,Need Attention
+EB-13870,Emily Burns,106,33,8301.657,3,3,4,334,Need Attention
+EB-13930,Eric Barreto,167,21,2833.8000000000006,4,1,2,412,New Customers
+EB-13975,Erica Bern,6,18,4929.765,1,1,2,112,Lost Customers
+EB-14110,Eugene Barchas,119,33,9213.378,4,3,4,434,Need Attention
+EB-14170,Evan Bailliet,88,21,3558.9779999999996,3,1,2,312,About To Sleep
+EC-14050,Erin Creighton,59,21,1385.7420000000002,3,1,1,311,New Customers
+ED-13885,Emily Ducich,141,42,10454.760000000002,4,4,4,444,Loyal
+EG-13900,Emily Grady,28,27,5496.0599999999995,1,2,3,123,Hibernating Customers
+EH-13765,Edward Hooks,141,96,30932.640000000003,4,5,5,455,Champions
+EH-13945,Eric Hoffmann,223,51,2052.513,4,4,1,441,Potential Loyalist
+EH-13990,Erica Hackney,412,24,2477.85,5,2,1,521,Promising
+EH-14005,Erica Hernandez,8,33,3658.5899999999997,1,3,2,132,Hibernating Customers
+EH-14125,Eugene Hildebrand,78,58,9308.789,3,5,4,354,Loyal
+EH-14185,Evan Henry,111,24,2771.652,4,2,1,421,New Customers
+EJ-13720,Ed Jacobs,308,24,6486.522,5,2,3,523,Promising
+EJ-14155,Eva Jacobs,63,24,7970.073,3,2,3,323,Potential Loyalist
+EK-13795,Eileen Kiefer,50,12,3910.434,2,1,2,212,Hibernating Customers
+EL-13735,Ed Ludwig,83,6,372.84000000000003,3,1,1,311,New Customers
+EM-13810,Eleni McCrary,138,21,7701.029999999999,4,1,3,413,Promising
+EM-13825,Elizabeth Moffitt,61,48,7018.794,3,4,3,343,Need Attention
+EM-13960,Eric Murdock,157,18,2801.112,4,1,2,412,New Customers
+EM-14065,Erin Mull,53,18,686.97,2,1,1,211,Hibernating Customers
+EM-14095,Eudokia Martin,119,30,3123.1260000000007,4,2,2,422,New Customers
+EM-14140,Eugene Moren,54,63,13765.308000000003,2,5,5,255,At Risk
+EM-14200,Evan Minnotte,164,12,1100.466,4,1,1,411,New Customers
+EN-13780,Edward Nazzal,293,27,6598.098,5,2,3,523,Promising
+EP-13915,Emily Phan,18,93,16434.182399999998,1,5,5,155,Cannot Lose Them
+ER-13855,Elpida Rittenbach,428,15,3737.364,5,1,2,512,New Customers
+ES-14020,Erica Smith,46,24,10531.374,2,2,4,224,At Risk
+ES-14080,Erin Smith,34,60,13973.771999999997,2,5,5,255,At Risk
+FA-14230,Frank Atkinson,103,51,8952.162,3,4,4,344,Loyal
+FC-14245,Frank Carlisle,76,42,10256.226,3,4,4,344,Loyal
+FC-14335,Fred Chung,190,30,11668.098,4,2,4,424,Promising
+FG-14260,Frank Gastineau,40,39,4891.071999999999,2,3,2,232,Hibernating Customers
+FH-14275,Frank Hawley,43,63,12768.816,2,5,4,254,At Risk
+FH-14350,Fred Harton,218,42,6813.852,4,4,3,443,Need Attention
+FH-14365,Fred Hopkins,11,39,20961.588,1,3,5,135,At Risk
+FM-14215,Filia McAdams,13,45,7369.913999999999,1,4,3,143,At Risk
+FM-14290,Frank Merwin,42,60,11208.594000000001,2,5,4,254,At Risk
+FM-14380,Fred McMath,27,46,7778.527999999999,1,4,3,143,At Risk
+FO-14305,Frank Olsen,44,45,8035.313999999999,2,4,3,243,At Risk
+FP-14320,Frank Preis,29,42,12140.238,1,4,4,144,Cannot Lose Them
+FW-14395,Fred Wasserman,369,9,239.25,5,1,1,511,New Customers
+GA-14515,George Ashbrook,155,42,11759.328,4,4,4,444,Loyal
+GA-14725,Guy Armstrong,11,66,4195.146,1,5,2,152,At Risk
+GB-14530,George Bell,68,60,4705.32,3,5,2,352,Potential Loyalist
+GB-14575,Giulietta Baptist,19,48,14148.863999999998,1,4,5,145,At Risk
+GD-14590,Giulietta Dortch,11,18,5664.21,1,1,3,113,Cannot Lose Them
+GG-14650,Greg Guthrie,49,84,13032.091999999999,2,5,5,255,At Risk
+GH-14410,Gary Hansen,81,51,8458.401,3,4,4,344,Loyal
+GH-14425,Gary Hwang,56,30,12518.538,2,2,4,224,At Risk
+GH-14485,Gene Hale,394,9,4083.732,5,1,2,512,New Customers
+GH-14665,Greg Hansen,8,9,440.8224,1,1,1,111,Lost Customers
+GK-14620,Grace Kelly,118,42,19491.81,4,4,5,445,Champions
+GM-14440,Gary McGarr,89,33,10748.46,3,3,4,334,Need Attention
+GM-14455,Gary Mitchum,22,36,9235.872,1,3,4,134,At Risk
+GM-14500,Gene McClure,112,39,3767.046,4,3,2,432,Potential Loyalist
+GM-14680,Greg Matthias,158,33,9490.884000000002,4,3,4,434,Need Attention
+GM-14695,Greg Maxwell,123,33,18149.898,4,3,5,435,Loyal
+GP-14740,Guy Phonely,771,15,709.59,5,1,1,511,New Customers
+GR-14560,Georgia Rosenberg,1141,15,3853.1400000000003,5,1,2,512,New Customers
+GT-14635,Grant Thornton,62,18,28053.636,3,1,5,315,Promising
+GT-14710,Greg Tran,42,87,35460.359999999986,2,5,5,255,At Risk
+GT-14755,Guy Thornton,40,21,679.308,2,1,1,211,Hibernating Customers
+GW-14605,Giulietta Weimer,34,27,6567.056999999999,2,2,3,223,Hibernating Customers
+GZ-14470,Gary Zandusky,13,42,13065.45,1,4,5,145,At Risk
+GZ-14545,George Zrebassa,163,19,7438.353999999999,4,1,3,413,Promising
+HA-14905,Helen Abelman,75,30,6489.899999999998,3,2,3,323,Potential Loyalist
+HA-14920,Helen Andreada,26,54,7752.473999999999,1,4,3,143,At Risk
+HD-14785,Harold Dahlen,775,21,754.0799999999999,5,1,1,511,New Customers
+HE-14800,Harold Engle,18,33,2650.5959999999995,1,3,1,131,Lost Customers
+HF-14995,Herbert Flentye,27,57,7599.491999999999,1,5,3,153,At Risk
+HG-14845,Harry Greene,60,30,2356.8839999999996,3,2,1,321,About To Sleep
+HG-14965,Henry Goldwyn,29,51,9742.926000000001,1,4,4,144,Cannot Lose Them
+HG-15025,Hunter Glantz,12,33,11070.852,1,3,4,134,At Risk
+HH-15010,Hilary Holden,78,18,656.004,3,1,1,311,New Customers
+HJ-14875,Heather Jas,132,18,1074.3,4,1,1,411,New Customers
+HK-14890,Heather Kirkland,157,45,14633.351999999999,4,4,5,445,Champions
+HL-15040,Hunter Lopez,49,33,38619.894,2,3,5,235,At Risk
+HM-14860,Harry Marie,8,60,24710.2944,1,5,5,155,Cannot Lose Them
+HM-14980,Henry MacAllister,253,21,2208.828,5,1,1,511,New Customers
+HO-15230,Harry Olson,6,2,6.048,1,1,1,111,Lost Customers
+HO-15231,Harry Olson,295,2,620.24,5,1,1,511,New Customers
+HO-15232,Harry Olson,295,2,140.928,5,1,1,511,New Customers
+HO-15233,Harry Olson,295,2,39.36,5,1,1,511,New Customers
+HO-15234,Harry Olson,295,2,281.34,5,1,1,511,New Customers
+HP-14815,Harold Pawlan,36,30,5970.942000000001,2,2,3,223,Hibernating Customers
+HR-14770,Hallie Redmond,19,39,3897.8640000000005,1,3,2,132,Hibernating Customers
+HR-14830,Harold Ryan,165,42,15746.360999999999,4,4,5,445,Champions
+HW-14935,Helen Wasserman,123,60,27900.762,4,5,5,455,Champions
+HZ-14950,Henia Zydlo,41,18,2659.56,2,1,1,211,Hibernating Customers
+IG-15085,Ivan Gibson,77,21,2233.722,3,1,1,311,New Customers
+IL-15100,Ivan Liston,148,42,15122.207999999999,4,4,5,445,Champions
+IM-15055,Ionia McGrath,416,12,8617.89,5,1,4,514,Promising
+IM-15070,Irene Maddox,397,63,14791.422,5,5,5,555,Champions
+JA-15970,Joseph Airdo,98,72,19473.077999999998,3,5,5,355,Loyal
+JB-15400,Jennifer Braxton,13,50,5413.694999999999,1,4,3,143,At Risk
+JB-15925,Joni Blumstein,743,24,2701.656,5,2,1,521,Promising
+JB-16000,Joy Bell-,49,21,1932.3564000000001,2,1,1,211,Hibernating Customers
+JB-16045,Julia Barnett,13,27,7554.345,1,2,3,123,Hibernating Customers
+JC-15340,Jasper Cacioppo,120,12,213.78900000000002,4,1,1,411,New Customers
+JC-15385,Jenna Caffey,181,12,3174.3240000000005,4,1,2,412,New Customers
+JC-15775,John Castell,164,48,8316.165,4,4,4,444,Loyal
+JC-16105,Julie Creighton,63,27,2575.7280000000005,3,2,1,321,About To Sleep
+JD-15790,John Dryer,123,21,6457.0560000000005,4,1,3,413,Promising
+JD-15895,Jonathan Doherty,401,96,22832.592,5,5,5,555,Champions
+JD-16015,Joy Daniels,118,33,1156.29,4,3,1,431,Potential Loyalist
+JD-16060,Julia Dunbar,306,18,2086.326,5,1,1,511,New Customers
+JD-16150,Justin Deggeller,47,51,26484.091500000006,2,4,5,245,At Risk
+JE-15475,Jeremy Ellison,199,39,4166.045999999999,4,3,2,432,Potential Loyalist
+JE-15610,Jim Epp,54,60,23264.928,2,5,5,255,At Risk
+JE-15715,Joe Elijah,52,74,27857.144999999997,2,5,5,255,At Risk
+JE-15745,Joel Eaton,57,69,20282.445,2,5,5,255,At Risk
+JE-16165,Justin Ellison,26,21,8091.744,1,1,3,113,Cannot Lose Them
+JF-15190,Jamie Frazer,71,57,6838.757999999999,3,5,3,353,Potential Loyalist
+JF-15295,Jason Fortune-,231,42,2865.372,4,4,2,442,Potential Loyalist
+JF-15355,Jay Fein,111,48,5735.532,4,4,3,443,Need Attention
+JF-15415,Jennifer Ferguson,8,42,7114.344,1,4,3,143,At Risk
+JF-15490,Jeremy Farry,127,45,3248.754,4,4,2,442,Potential Loyalist
+JF-15565,Jill Fjeld,60,48,12594.996,3,4,4,344,Loyal
+JG-15115,Jack Garza,764,21,7076.028,5,1,3,513,Promising
+JG-15160,James Galang,7,54,19099.176,1,4,5,145,At Risk
+JG-15310,Jason Gross,8,33,6721.74,1,3,3,133,At Risk
+JG-15805,John Grady,229,27,4521.054,4,2,2,422,New Customers
+JH-15430,Jennifer Halladay,11,21,927.843,1,1,1,111,Lost Customers
+JH-15820,John Huston,180,24,1586.73,4,2,1,421,New Customers
+JH-15910,Jonathan Howell,47,27,2878.4309999999996,2,2,2,222,Hibernating Customers
+JH-15985,Joseph Holt,35,42,23864.994000000002,2,4,5,245,At Risk
+JH-16180,Justin Hirsh,411,15,6769.182000000002,5,1,3,513,Promising
+JJ-15445,Jennifer Jackson,490,18,2127.534,5,1,1,511,New Customers
+JJ-15760,Joel Jenkins,759,9,585.0,5,1,1,511,New Customers
+JK-15205,Jamie Kunitz,67,39,13281.426,3,3,5,335,Loyal
+JK-15325,Jason Klamczynski,293,12,1151.4359999999997,5,1,1,511,New Customers
+JK-15370,Jay Kimmel,50,51,8128.896,2,4,3,243,At Risk
+JK-15625,Jim Karlsson,67,36,11280.083999999999,3,3,4,334,Need Attention
+JK-15640,Jim Kriz,186,36,14281.301999999998,4,3,5,435,Loyal
+JK-15730,Joe Kamberova,90,60,14601.599999999997,3,5,5,355,Loyal
+JK-16090,Juliana Krohn,34,27,11243.004,2,2,4,224,At Risk
+JK-16120,Julie Kriz,123,51,8797.452,4,4,4,444,Loyal
+JL-15130,Jack Lebron,14,36,3644.868,1,3,2,132,Hibernating Customers
+JL-15175,James Lanier,12,21,4714.5689999999995,1,1,2,112,Lost Customers
+JL-15235,Janet Lee,125,30,6611.100000000001,4,2,3,423,Potential Loyalist
+JL-15505,Jeremy Lonsdale,55,51,9521.622,2,4,4,244,At Risk
+JL-15835,John Lee,27,102,29399.768999999997,1,5,5,155,Cannot Lose Them
+JL-15850,John Lucas,621,33,8175.768,5,3,3,533,Potential Loyalist
+JM-15250,Janet Martin,43,57,9477.366,2,5,4,254,At Risk
+JM-15265,Janet Molinari,43,39,5412.438,2,3,3,233,Hibernating Customers
+JM-15535,Jessica Myrick,108,32,5536.9490000000005,4,3,3,433,Potential Loyalist
+JM-15580,Jill Matthias,6,21,911.8439999999998,1,1,1,111,Lost Customers
+JM-15655,Jim Mitchum,14,36,2594.8410000000003,1,3,1,131,Lost Customers
+JM-15865,John Murray,115,39,22875.228000000003,4,3,5,435,Loyal
+JM-16195,Justin MacKendrick,63,57,8501.778,3,5,4,354,Loyal
+JO-15145,Jack O'Briant,63,39,9764.847,3,3,4,334,Need Attention
+JO-15280,Jas O'Carroll,98,33,5802.815999999999,3,3,3,333,Potential Loyalist
+JO-15550,Jesus Ocampo,221,33,3272.514,4,3,2,432,Potential Loyalist
+JP-11135,James Peterman,7,6,515.2,1,1,1,111,Lost Customers
+JP-15460,Jennifer Patt,43,45,5007.405,2,4,2,242,At Risk
+JP-15520,Jeremy Pistek,14,48,10906.782,1,4,4,144,Cannot Lose Them
+JP-16135,Julie Prescott,108,39,5123.13,4,3,2,432,Potential Loyalist
+JR-15670,Jim Radford,600,9,3469.9739999999997,5,1,2,512,New Customers
+JR-15700,Jocasta Rupert,74,3,2591.64,3,1,1,311,New Customers
+JR-16210,Justin Ritter,39,30,6605.058,2,2,3,223,Hibernating Customers
+JS-13215,Jennifer Sheldon,101,2,19.98,3,1,1,311,New Customers
+JS-15595,Jill Stevenson,125,24,4252.9619999999995,4,2,2,422,New Customers
+JS-15685,Jim Sink,48,33,3393.192,2,3,2,232,Hibernating Customers
+JS-15880,John Stevenson,541,27,11604.06,5,2,4,524,Promising
+JS-15940,Joni Sundaresam,470,24,1407.507,5,2,1,521,Promising
+JS-16030,Joy Smith,34,54,7549.482,2,4,3,243,At Risk
+JT-12540,Jill Trafton,292,2,144.588,5,1,1,511,New Customers
+JW-15220,Jane Waco,48,62,24289.781999999996,2,5,5,255,At Risk
+JW-15955,Joni Wasserman,11,33,3732.258,1,3,2,132,Hibernating Customers
+JW-16075,Julia West,468,21,4286.193,5,1,2,512,New Customers
+KA-16525,Kelly Andreada,42,33,4558.517999999999,2,3,2,232,Hibernating Customers
+KB-16240,Karen Bern,10,30,9457.845,1,2,4,124,At Risk
+KB-16315,Karl Braun,302,66,4708.392,5,5,2,552,Potential Loyalist
+KB-16405,Katrina Bavinger,123,27,2726.463,4,2,1,421,New Customers
+KB-16585,Ken Black,236,69,8234.226,5,5,4,554,Champions
+KB-16600,Ken Brennan,7,27,2951.7659999999996,1,2,2,122,Hibernating Customers
+KC-16255,Karen Carlisle,414,30,6362.862,5,2,3,523,Promising
+KC-16540,Kelly Collister,103,15,11724.786,3,1,4,314,Promising
+KC-16675,Kimberly Carter,63,21,3438.1500000000005,3,1,2,312,About To Sleep
+KD-16270,Karen Daniels,491,48,24847.074,5,4,5,545,Champions
+KD-16345,Katherine Ducich,47,30,5666.892,2,2,3,223,Hibernating Customers
+KD-16495,Keith Dawkins,118,84,24543.767999999996,4,5,5,455,Champions
+KD-16615,Ken Dana,295,39,6730.53,5,3,3,533,Potential Loyalist
+KE-16420,Katrina Edelman,32,45,5060.1936000000005,1,4,2,142,At Risk
+KF-16285,Karen Ferguson,103,54,31812.797999999995,3,4,5,345,Loyal
+KH-16330,Katharine Harms,46,54,9938.591999999999,2,4,4,244,At Risk
+KH-16360,Katherine Hughes,7,42,9301.836000000001,1,4,4,144,Cannot Lose Them
+KH-16510,Keith Herrera,28,69,17858.577,1,5,5,155,Cannot Lose Them
+KH-16630,Ken Heidel,64,51,11756.898000000001,3,4,4,344,Loyal
+KH-16690,Kristen Hastings,8,45,17972.397,1,4,5,145,At Risk
+KL-16555,Kelly Lampkin,22,66,15049.464,1,5,5,155,Cannot Lose Them
+KL-16645,Ken Lonsdale,53,87,42525.687,2,5,5,255,At Risk
+KM-16225,Kalyca Meade,20,57,6782.874,1,5,3,153,At Risk
+KM-16375,Katherine Murray,62,60,16860.557999999997,3,5,5,355,Loyal
+KM-16660,Khloe Miller,21,27,1360.614,1,2,1,121,Lost Customers
+KM-16720,Kunst Miller,34,84,14728.416000000005,2,5,5,255,At Risk
+KN-16390,Katherine Nockton,25,51,7851.815999999999,1,4,3,143,At Risk
+KN-16450,Kean Nguyen,58,24,6515.886,3,2,3,323,Potential Loyalist
+KN-16705,Kristina Nunn,104,45,6841.74,3,4,3,343,Need Attention
+KS-16300,Karen Seio,301,12,265.416,5,1,1,511,New Customers
+KT-16465,Kean Takahito,398,42,9171.300000000001,5,4,4,544,Champions
+KT-16480,Kean Thornton,106,39,13926.2652,3,3,5,335,Loyal
+KW-16435,Katrina Willman,102,30,13249.560000000003,3,2,5,325,Need Attention
+KW-16570,Kelly Williams,777,15,1347.288,5,1,1,511,New Customers
+LA-16780,Laura Armstrong,160,78,26019.666000000005,4,5,5,455,Champions
+LB-16735,Larry Blacks,54,9,150.56400000000002,2,1,1,211,Hibernating Customers
+LB-16795,Laurel Beltran,158,72,14957.028,4,5,5,455,Champions
+LC-16870,Lena Cacioppo,33,90,7742.112,2,5,3,253,At Risk
+LC-16885,Lena Creighton,22,69,22989.378,1,5,5,155,Cannot Lose Them
+LC-16930,Linda Cazamias,47,42,13478.838,2,4,5,245,At Risk
+LC-16960,Lindsay Castell,443,21,9739.878000000002,5,1,4,514,Promising
+LC-17050,Liz Carlisle,60,27,6285.192000000001,3,2,3,323,Potential Loyalist
+LC-17140,Logan Currie,19,57,7900.746,1,5,3,153,At Risk
+LD-16855,Lela Donovan,559,3,15.912,5,1,1,511,New Customers
+LD-17005,Lisa DeCherney,421,21,5885.802000000001,5,1,3,513,Promising
+LE-16810,Laurel Elliston,27,27,4408.349999999999,1,2,2,122,Hibernating Customers
+LF-17185,Luke Foster,28,48,11791.526999999998,1,4,4,144,Cannot Lose Them
+LH-16750,Larry Hughes,157,9,862.278,4,1,1,411,New Customers
+LH-16900,Lena Hernandez,27,45,6885.996000000001,1,4,3,143,At Risk
+LH-17020,Lisa Hazard,245,18,954.7170000000001,5,1,1,511,New Customers
+LH-17155,Logan Haushalter,392,57,5219.067,5,5,3,553,Potential Loyalist
+LL-16840,Lauren Leatherbury,255,36,8223.612,5,3,3,533,Potential Loyalist
+LM-17065,Liz MacKendrick,398,21,4040.3219999999997,5,1,2,512,New Customers
+LO-17170,Lori Olson,8,27,1933.0500000000002,1,2,1,121,Lost Customers
+LP-17080,Liz Pelletier,46,27,2269.818,2,2,1,221,About To Sleep
+LP-17095,Liz Preis,15,45,10960.196999999998,1,4,4,144,Cannot Lose Them
+LR-16915,Lena Radford,32,48,15428.676,1,4,5,145,At Risk
+LR-17035,Lisa Ryan,138,36,5637.918000000001,4,3,3,433,Potential Loyalist
+LS-16945,Linda Southworth,184,42,8535.810000000001,4,4,4,444,Loyal
+LS-16975,Lindsay Shagiari,26,66,8966.021999999999,1,5,4,154,Cannot Lose Them
+LS-17200,Luke Schmidt,102,42,3030.768,3,4,2,342,Potential Loyalist
+LS-17230,Lycoris Saunders,783,18,1106.6399999999999,5,1,1,511,New Customers
+LS-17245,Lynn Smith,40,36,3024.408,2,3,2,232,Hibernating Customers
+LT-16765,Larry Tron,32,9,989.628,1,1,1,111,Lost Customers
+LT-17110,Liz Thompson,40,42,8808.756000000001,2,4,4,244,At Risk
+LW-16825,Laurel Workman,94,45,6714.183,3,4,3,343,Need Attention
+LW-16990,Lindsay Williams,39,33,9690.923999999999,2,3,4,234,At Risk
+LW-17125,Liz Willingham,211,15,3777.12,4,1,2,412,New Customers
+LW-17215,Luke Weiss,27,45,16261.542,1,4,5,145,At Risk
+MA-17560,Matt Abelman,70,102,12897.483,3,5,5,355,Loyal
+MA-17995,Michelle Arnett,192,36,7359.852,4,3,3,433,Potential Loyalist
+MB-17305,Maria Bertelson,54,57,4646.106000000001,2,5,2,252,At Risk
+MB-18085,Mick Brown,50,30,4284.693,2,2,2,222,Hibernating Customers
+MC-17275,Marc Crier,82,39,8177.945999999999,3,3,3,333,Potential Loyalist
+MC-17425,Mark Cousins,406,30,13296.414,5,2,5,525,Promising
+MC-17575,Matt Collins,33,33,3911.679,2,3,2,232,Hibernating Customers
+MC-17590,Matt Collister,57,51,7278.201,2,4,3,243,At Risk
+MC-17605,Matt Connell,118,54,6774.576,4,4,3,443,Need Attention
+MC-17635,Matthew Clasen,195,24,2385.462,4,2,1,421,New Customers
+MC-17845,Michael Chen,7,42,11417.142,1,4,4,144,Cannot Lose Them
+MC-18100,Mick Crebagga,47,57,6656.939999999999,2,5,3,253,At Risk
+MC-18130,Mike Caudle,376,33,4745.994,5,3,2,532,Potential Loyalist
+MD-17350,Maribeth Dona,123,51,11299.146,4,4,4,444,Loyal
+MD-17860,Michael Dominguez,42,24,3614.7300000000005,2,2,2,222,Hibernating Customers
+ME-17320,Maria Etezadi,48,66,31991.184,2,5,5,255,At Risk
+ME-17725,Max Engle,34,39,5725.359600000001,2,3,3,233,Hibernating Customers
+ME-18010,Michelle Ellison,98,18,3770.8320000000003,3,1,2,312,About To Sleep
+MF-17665,Maureen Fritzler,428,24,2811.117,5,2,2,522,Promising
+MF-18250,Monica Federle,13,36,5274.900000000001,1,3,3,133,At Risk
+MG-17650,Matthew Grinstein,35,42,11355.828,2,4,4,244,At Risk
+MG-17680,Maureen Gastineau,98,30,7050.564,3,2,3,323,Potential Loyalist
+MG-17695,Maureen Gnade,562,21,4026.8460000000005,5,1,2,512,New Customers
+MG-17875,Michael Grace,122,21,3728.4990000000003,4,1,2,412,New Customers
+MG-17890,Michael Granlund,105,39,2329.152,3,3,1,331,About To Sleep
+MG-18145,Mike Gockenbach,90,24,9184.629,3,2,4,324,Need Attention
+MG-18205,Mitch Gastineau,270,6,50.217,5,1,1,511,New Customers
+MH-17290,Marc Harrigan,125,39,7182.075000000001,4,3,3,433,Potential Loyalist
+MH-17440,Mark Haberlin,383,27,1200.048,5,2,1,521,Promising
+MH-17455,Mark Hamilton,91,33,7368.546,3,3,3,333,Potential Loyalist
+MH-17620,Matt Hagelstein,161,18,3758.3999999999996,4,1,2,412,New Customers
+MH-17785,Maya Herman,104,33,6611.334,3,3,3,333,Potential Loyalist
+MH-18025,Michelle Huthwaite,55,30,8954.844,2,2,4,224,At Risk
+MH-18115,Mick Hernandez,11,66,16509.279000000002,1,5,5,155,Cannot Lose Them
+MJ-17740,Max Jones,28,45,18962.237999999998,1,4,5,145,At Risk
+MK-17905,Michael Kennedy,34,51,6907.103999999999,2,4,3,243,At Risk
+MK-18160,Mike Kennedy,246,33,3094.806,5,3,2,532,Potential Loyalist
+MK-19560,Michael Knudson,34,8,225.696,2,1,1,211,Hibernating Customers
+ML-17395,Marina Lichtenstein,75,60,8168.5289999999995,3,5,3,353,Potential Loyalist
+ML-17410,Maris LaWare,60,45,8764.499999999998,3,4,4,344,Loyal
+ML-17755,Max Ludwig,35,39,6215.742,2,3,3,233,Hibernating Customers
+ML-18040,Michelle Lonsdale,85,12,2226.246,3,1,1,311,New Customers
+ML-18265,Muhammed Lee,106,9,486.696,3,1,1,311,New Customers
+MM-17260,Magdelene Morse,174,18,3942.0690000000004,4,1,2,412,New Customers
+MM-17920,Michael Moore,13,48,11382.240000000002,1,4,4,144,Cannot Lose Them
+MM-18055,Michelle Moray,67,57,8249.642999999998,3,5,4,354,Loyal
+MM-18280,Muhammed MacIntyre,91,36,2326.242,3,3,1,331,About To Sleep
+MN-17935,Michael Nguyen,40,30,7433.838000000001,2,2,3,223,Hibernating Customers
+MO-17500,Mary O'Rourke,78,15,2767.4610000000002,3,1,1,311,New Customers
+MO-17800,Meg O'Connel,110,33,5061.080999999999,4,3,2,432,Potential Loyalist
+MO-17950,Michael Oakman,186,12,462.86400000000003,4,1,1,411,New Customers
+MP-17470,Mark Packer,725,42,9618.396,5,4,4,544,Champions
+MP-17965,Michael Paige,78,64,12166.11,3,5,4,354,Loyal
+MP-18175,Mike Pelletier,22,57,15263.76,1,5,5,155,Cannot Lose Them
+MR-17545,Mathew Reese,131,18,1917.534,4,1,1,411,New Customers
+MS-17365,Maribeth Schnelling,279,72,22331.07,5,5,5,555,Champions
+MS-17530,MaryBeth Skach,441,21,1426.9679999999998,5,1,1,511,New Customers
+MS-17710,Maurice Satty,420,45,4840.206000000002,5,4,2,542,Potential Loyalist
+MS-17770,Maxwell Schwartz,127,57,9434.034000000001,4,5,4,454,Champions
+MS-17830,Melanie Seite,459,15,1111.044,5,1,1,511,New Customers
+MS-17980,Michael Stewart,32,33,2565.348,1,3,1,131,Lost Customers
+MT-17815,Meg Tillman,55,30,8670.416999999998,2,2,4,224,At Risk
+MT-18070,Michelle Tran,209,33,3958.3494,4,3,2,432,Potential Loyalist
+MV-17485,Mark Van Huff,33,45,4680.150000000001,2,4,2,242,At Risk
+MV-18190,Mike Vittorini,25,33,5203.722,1,3,2,132,Hibernating Customers
+MW-18220,Mitch Webber,23,42,16025.7,1,4,5,145,At Risk
+MW-18235,Mitch Willingham,50,9,15761.627999999999,2,1,5,215,Cannot Lose Them
+MY-17380,Maribeth Yedwab,35,39,6762.8550000000005,2,3,3,233,Hibernating Customers
+MY-18295,Muhammed Yedwab,77,63,12458.088000000002,3,5,4,354,Loyal
+MZ-17335,Maria Zettner,36,18,1780.818,2,1,1,211,Hibernating Customers
+MZ-17515,Mary Zewe,288,30,7694.718,5,2,3,523,Promising
+NB-18580,Nicole Brennan,1171,6,821.6159999999999,5,1,1,511,New Customers
+NB-18655,Nona Balk,25,51,5917.797,1,4,3,143,At Risk
+NC-18340,Nat Carroll,230,51,7384.2119999999995,4,4,3,443,Need Attention
+NC-18415,Nathan Cano,47,42,6656.97,2,4,3,243,At Risk
+NC-18535,Nick Crebassa,12,45,24725.217,1,4,5,145,At Risk
+NC-18625,Noah Childs,210,27,5465.226000000001,4,2,3,423,Potential Loyalist
+NC-19470,Neil Cohen,34,6,382.144,2,1,1,211,Hibernating Customers
+ND-18370,Natalie DeCherney,33,54,12978.417,2,4,5,245,At Risk
+ND-18460,Neil Ducich,189,24,8680.365000000002,4,2,4,424,Promising
+NF-18385,Natalie Fritzler,85,42,24968.478,3,4,5,345,Loyal
+NF-18475,Neil Französisch,532,12,1131.486,5,1,1,511,New Customers
+NF-18595,Nicole Fjeld,120,44,11066.011999999999,4,4,4,444,Loyal
+NG-18355,Nat Gilpin,54,48,5608.74,2,4,3,243,At Risk
+NG-18430,Nathan Gelder,54,27,4187.814,2,2,2,222,Hibernating Customers
+NH-18610,Nicole Hansen,195,33,8019.87,4,3,3,433,Potential Loyalist
+NK-18490,Neil Knudson,76,33,1716.144,3,3,1,331,About To Sleep
+NL-18310,Nancy Lomonaco,64,30,4254.2699999999995,3,2,2,322,Hibernating Customers
+NM-18445,Nathan Mautz,166,42,19378.031999999996,4,4,5,445,Champions
+NM-18520,Neoma Murray,250,45,6485.937000000001,5,4,3,543,Loyal
+NP-18325,Naresj Patel,31,63,16588.859999999997,1,5,5,155,Cannot Lose Them
+NP-18670,Nora Paige,64,30,11725.205999999998,3,2,4,324,Need Attention
+NP-18685,Nora Pelletier,413,21,3686.0940000000005,5,1,2,512,New Customers
+NP-18700,Nora Preis,144,39,23709.5475,4,3,5,435,Loyal
+NR-18550,Nick Radford,216,39,7101.830999999998,4,3,3,433,Potential Loyalist
+NS-18505,Neola Schneider,12,45,7727.588999999999,1,4,3,143,At Risk
+NS-18640,Noel Staavos,180,78,8894.469000000001,4,5,4,454,Champions
+NW-18400,Natalie Webber,178,66,21702.042,4,5,5,455,Champions
+NZ-18565,Nick Zandusky,91,60,7464.929999999999,3,5,3,353,Potential Loyalist
+ON-18715,Odella Nelson,417,45,4702.56,5,4,2,542,Potential Loyalist
+OT-18730,Olvera Toch,71,30,11455.872,3,2,4,324,Need Attention
+PA-19060,Pete Armstrong,109,21,2188.224,4,1,1,411,New Customers
+PB-18805,Patrick Bzostek,31,30,2221.0679999999998,1,2,1,121,Lost Customers
+PB-19105,Peter Bühler,63,15,2064.9719999999998,3,1,1,311,New Customers
+PB-19150,Philip Brown,103,33,4370.85,3,3,2,332,Hibernating Customers
+PB-19210,Phillip Breyer,694,6,398.214,5,1,1,511,New Customers
+PC-18745,Pamela Coakley,8,15,5496.192,1,1,3,113,Cannot Lose Them
+PC-19000,Pauline Chand,888,9,3184.464,5,1,2,512,New Customers
+PF-19120,Peter Fuller,841,57,27188.592,5,5,5,555,Champions
+PF-19165,Philip Fox,202,30,8310.000000000002,4,2,4,424,Promising
+PF-19225,Phillip Flathmann,120,30,6618.383999999998,4,2,3,423,Potential Loyalist
+PG-18820,Patrick Gardner,42,78,9260.721000000001,2,5,4,254,At Risk
+PG-18895,Paul Gonzalez,63,51,5961.491999999999,3,4,3,343,Need Attention
+PH-18790,Patricia Hirasaki,76,6,2188.9439999999995,3,1,1,311,New Customers
+PJ-18835,Patrick Jones,45,39,3660.2700000000004,2,3,2,232,Hibernating Customers
+PJ-19015,Pauline Johnson,140,30,5472.702,4,2,3,423,Potential Loyalist
+PK-18910,Paul Knutson,490,9,4323.456,5,1,2,512,New Customers
+PK-19075,Pete Kriz,15,75,25940.801999999996,1,5,5,155,Cannot Lose Them
+PL-18925,Paul Lucas,21,24,718.443,1,2,1,121,Lost Customers
+PM-18940,Paul MacIntyre,393,12,4216.206,5,1,2,512,New Customers
+PM-19135,Peter McVee,57,21,12346.985999999999,2,1,4,214,Cannot Lose Them
+PN-18775,Parhena Norris,36,39,4401.456,2,3,2,232,Hibernating Customers
+PO-18850,Patrick O'Brill,10,66,22421.484599999996,1,5,5,155,Cannot Lose Them
+PO-18865,Patrick O'Donnell,6,39,7479.642,1,3,3,133,At Risk
+PO-19180,Philisse Overcash,166,54,14679.129,4,4,5,445,Champions
+PO-19195,Phillina Ober,92,30,3170.574,3,2,2,322,Hibernating Customers
+PP-18955,Paul Prost,103,102,21757.823999999997,3,5,5,355,Loyal
+PR-18880,Patrick Ryan,42,36,5520.534,2,3,3,233,Hibernating Customers
+PS-18760,Pamela Stobb,113,63,6544.437,4,5,3,453,Potential Loyalist
+PS-18970,Paul Stevenson,75,39,3835.917,3,3,2,332,Hibernating Customers
+PS-19045,Penelope Sewall,242,39,20530.902000000002,5,3,5,535,Need Attention
+PT-19090,Pete Takahito,77,21,481.71599999999995,3,1,1,311,New Customers
+PV-18985,Paul Van Hugh,95,39,8628.137999999999,3,3,4,334,Need Attention
+PW-19030,Pauline Webber,52,39,10364.748000000001,2,3,4,234,At Risk
+PW-19240,Pierre Wener,471,36,11767.244999999999,5,3,4,534,Need Attention
+QJ-19255,Quincy Jones,31,39,18325.014,1,3,5,135,At Risk
+RA-19285,Ralph Arnett,11,51,7853.718000000001,1,4,3,143,At Risk
+RA-19885,Ruben Ausman,49,45,11496.942,2,4,4,244,At Risk
+RA-19915,Russell Applegate,18,66,14380.628999999999,1,5,5,155,Cannot Lose Them
+RA-19945,Ryan Akin,67,27,5060.767500000001,3,2,2,322,Hibernating Customers
+RB-19330,Randy Bradley,74,18,3024.5879999999997,3,1,2,312,About To Sleep
+RB-19360,Raymond Buch,102,54,45352.017,3,4,5,345,Loyal
+RB-19435,Richard Bierner,25,48,7989.258000000001,1,4,3,143,At Risk
+RB-19465,Rick Bensley,15,69,14146.398,1,5,5,155,Cannot Lose Them
+RB-19570,Rob Beeghly,31,27,1585.638,1,2,1,121,Lost Customers
+RB-19645,Robert Barroso,655,21,663.2520000000001,5,1,1,511,New Customers
+RB-19705,Roger Barcio,60,21,6202.3499999999985,3,1,3,313,Promising
+RB-19795,Ross Baird,38,54,16899.948,2,4,5,245,At Risk
+RC-19825,Roy Collins,376,30,2899.2270000000003,5,2,2,522,Promising
+RC-19960,Ryan Crowe,116,33,2657.256,4,3,1,431,Potential Loyalist
+RD-19480,Rick Duston,78,45,12818.79,3,4,4,344,Loyal
+RD-19585,Rob Dowd,186,57,8738.682,4,5,4,454,Champions
+RD-19660,Robert Dilbeck,120,15,8359.896,4,1,4,414,Promising
+RD-19720,Roger Demir,27,60,4259.211,1,5,2,152,At Risk
+RD-19810,Ross DeVincentis,20,48,3412.848,1,4,2,142,At Risk
+RD-19900,Ruben Dartt,120,63,9401.771999999999,4,5,4,454,Champions
+RD-19930,Russell D'Ascenzo,48,30,2912.826,2,2,2,222,Hibernating Customers
+RE-19405,Ricardo Emerson,1103,3,145.07999999999998,5,1,1,511,New Customers
+RE-19450,Richard Eichhorn,308,27,2630.0880000000006,5,2,1,521,Promising
+RF-19345,Randy Ferguson,397,48,9927.45,5,4,4,544,Champions
+RF-19735,Roland Fjeld,95,42,7023.888,3,4,3,343,Need Attention
+RF-19840,Roy Französisch,12,33,2835.666,1,3,2,132,Hibernating Customers
+RH-19495,Rick Hansen,38,24,10864.128,2,2,4,224,At Risk
+RH-19510,Rick Huthwaite,474,36,20937.539999999997,5,3,5,535,Need Attention
+RH-19555,Ritsa Hightower,526,9,2221.1459999999997,5,1,1,511,New Customers
+RH-19600,Rob Haberlin,541,33,6257.219999999999,5,3,3,533,Potential Loyalist
+RK-19300,Ralph Kennedy,125,24,4380.576,4,2,2,422,New Customers
+RL-19615,Rob Lucas,127,72,18704.73,4,5,5,455,Champions
+RM-19375,Raymond Messe,352,27,4360.422,5,2,2,522,Promising
+RM-19675,Robert Marley,12,33,17937.288,1,3,5,135,At Risk
+RM-19750,Roland Murray,305,6,295.04999999999995,5,1,1,511,New Customers
+RO-19780,Rose O'Brian,41,36,11446.434,2,3,4,234,At Risk
+RP-19270,Rachel Payne,503,36,2863.9356000000002,5,3,2,532,Potential Loyalist
+RP-19390,Resi Pölking,39,75,15459.252,2,5,5,255,At Risk
+RP-19855,Roy Phan,34,45,6512.147999999998,2,4,3,243,At Risk
+RR-19315,Ralph Ritter,25,12,1847.7960000000005,1,1,1,111,Lost Customers
+RR-19525,Rick Reed,176,30,9906.785999999998,4,2,4,424,Promising
+RS-19420,Ricardo Sperren,82,27,9663.869999999999,3,2,4,324,Need Attention
+RS-19765,Roland Schwarz,42,42,12479.310000000001,2,4,4,244,At Risk
+RS-19870,Roy Skaria,25,9,66.984,1,1,1,111,Lost Customers
+RW-19540,Rick Wilson,126,69,22192.202999999998,4,5,5,455,Champions
+RW-19630,Rob Williams,95,48,9839.238,3,4,4,344,Loyal
+RW-19690,Robert Waldorf,85,45,10486.938,3,4,4,344,Loyal
+SA-20830,Sue Ann Reed,69,63,14302.024500000001,3,5,5,355,Loyal
+SB-20170,Sarah Bern,207,21,4044.06,4,1,2,412,New Customers
+SB-20185,Sarah Brown,194,36,19232.987999999998,4,3,5,435,Loyal
+SB-20290,Sean Braxton,53,51,24173.673000000003,2,4,5,245,At Risk
+SC-20020,Sam Craven,787,51,10088.890800000001,5,4,4,544,Champions
+SC-20050,Sample Company A,46,45,13873.716,2,4,5,245,At Risk
+SC-20095,Sanjit Chand,356,66,42427.002,5,5,5,555,Champions
+SC-20230,Scot Coram,155,33,13115.873999999998,4,3,5,435,Loyal
+SC-20260,Scott Cohen,52,58,11216.099,2,5,4,254,At Risk
+SC-20305,Sean Christensen,35,36,11937.194999999998,2,3,4,234,At Risk
+SC-20380,Shahid Collister,36,60,17977.608,2,5,5,255,At Risk
+SC-20440,Shaun Chance,42,30,5624.994000000001,2,2,3,223,Hibernating Customers
+SC-20575,Sonia Cooley,98,21,2708.1839999999997,3,1,1,311,New Customers
+SC-20680,Steve Carroll,132,24,3763.9200000000005,4,2,2,422,New Customers
+SC-20695,Steve Chapman,95,42,7729.224000000002,3,4,3,343,Need Attention
+SC-20725,Steven Cartwright,193,78,15678.630000000001,4,5,5,455,Champions
+SC-20770,Stewart Carmichael,47,63,13477.971000000001,2,5,5,255,At Risk
+SC-20800,Stuart Calhoun,36,15,837.7680000000001,2,1,1,211,Hibernating Customers
+SC-20845,Sung Chung,137,12,841.896,4,1,1,411,New Customers
+SD-20485,Shirley Daniels,206,63,18363.342,4,5,5,455,Champions
+SE-20110,Sanjit Engle,15,57,36628.314000000006,1,5,5,155,Cannot Lose Them
+SF-20065,Sandra Flanagan,65,27,2290.638,3,2,1,321,About To Sleep
+SF-20200,Sarah Foster,65,45,10268.357999999998,3,4,4,344,Loyal
+SF-20965,Sylvia Foulston,54,51,10009.605000000003,2,4,4,244,At Risk
+SG-20080,Sandra Glassco,14,33,10219.743,1,3,4,134,At Risk
+SG-20470,Sheri Gordon,189,42,5654.394,4,4,3,443,Need Attention
+SG-20605,Speros Goranitis,114,39,9374.496,4,3,4,434,Need Attention
+SG-20890,Susan Gilcrest,232,15,143.838,4,1,1,411,New Customers
+SH-19975,Sally Hughsby,35,87,10220.518500000002,2,5,4,254,At Risk
+SH-20395,Shahid Hopkins,29,45,6542.154000000001,1,4,3,143,At Risk
+SH-20635,Stefanie Holloman,771,6,6289.1759999999995,5,1,3,513,Promising
+SJ-20125,Sanjit Jacobs,101,72,11848.968,3,5,4,354,Loyal
+SJ-20215,Sarah Jordon,35,30,4023.108,2,2,2,222,Hibernating Customers
+SJ-20500,Shirley Jackson,259,21,3956.328,5,1,2,512,New Customers
+SK-19990,Sally Knutson,14,15,2650.227,1,1,1,111,Lost Customers
+SL-20155,Sara Luxemburg,76,27,9159.036000000002,3,2,4,324,Need Attention
+SM-20005,Sally Matthias,428,18,733.482,5,1,1,511,New Customers
+SM-20320,Sean Miller,85,45,75129.15000000001,3,4,5,345,Loyal
+SM-20905,Susan MacKendrick,613,18,3129.123,5,1,2,512,New Customers
+SM-20950,Suzanne McNair,31,68,16822.574,1,5,5,155,Cannot Lose Them
+SN-20560,Skye Norling,117,45,5581.254,4,4,3,443,Need Attention
+SN-20710,Steve Nguyen,85,57,9383.8776,3,5,4,354,Loyal
+SO-20335,Sean O'Donnell,35,45,7807.726500000001,2,4,3,243,At Risk
+SP-20545,Sibella Parks,334,30,3918.2579999999994,5,2,2,522,Promising
+SP-20620,Stefania Perrino,53,72,16320.957000000002,2,5,5,255,At Risk
+SP-20650,Stephanie Phelps,393,45,5617.308,5,4,3,543,Loyal
+SP-20860,Sung Pak,85,72,12848.82,3,5,5,355,Loyal
+SP-20920,Susan Pistek,76,42,11972.067,3,4,4,344,Loyal
+SR-20425,Sharelle Roach,14,27,9700.443000000001,1,2,4,124,At Risk
+SR-20740,Steven Roelle,202,36,13037.658,4,3,5,435,Loyal
+SS-20140,Saphhira Shifley,21,63,3972.0840000000003,1,5,2,152,At Risk
+SS-20410,Shahid Shariari,116,36,9170.421,4,3,4,434,Need Attention
+SS-20515,Shirley Schmidt,498,18,1840.2,5,1,1,511,New Customers
+SS-20590,Sonia Sunley,439,27,1255.4700000000003,5,2,1,521,Promising
+SS-20875,Sung Shariari,126,45,2893.9079999999994,4,4,2,442,Potential Loyalist
+ST-20530,Shui Tom,131,36,1300.0200000000002,4,3,1,431,Potential Loyalist
+SU-20665,Stephanie Ulpright,26,54,7786.092000000001,1,4,3,143,At Risk
+SV-20365,Seth Vernon,107,96,34412.85,3,5,5,355,Loyal
+SV-20785,Stewart Visinsky,327,75,12315.914999999999,5,5,4,554,Champions
+SV-20815,Stuart Van,82,18,3813.27,3,1,2,312,About To Sleep
+SV-20935,Susan Vittorini,8,39,5710.473,1,3,3,133,At Risk
+SW-20245,Scot Wooten,87,30,3255.2340000000004,3,2,2,322,Hibernating Customers
+SW-20275,Scott Williamson,36,21,5899.95,2,1,3,213,About To Sleep
+SW-20350,Sean Wendt,168,18,3057.132,4,1,2,412,New Customers
+SW-20455,Shaun Weien,168,27,8764.632000000001,4,2,4,424,Promising
+SW-20755,Steven Ward,541,24,2276.0879999999997,5,2,1,521,Promising
+SZ-20035,Sam Zeldin,41,60,10875.986999999997,2,5,4,254,At Risk
+TA-21385,Tom Ashbrook,75,30,43786.85999999999,3,2,5,325,Need Attention
+TB-21055,Ted Butterfield,125,54,4403.643,4,4,2,442,Potential Loyalist
+TB-21175,Thomas Boland,64,33,10767.887999999999,3,3,4,334,Need Attention
+TB-21190,Thomas Brumley,55,12,2448.5220000000004,2,1,1,211,Hibernating Customers
+TB-21250,Tim Brockman,356,57,4807.128000000001,5,5,2,552,Potential Loyalist
+TB-21280,Toby Braunhardt,590,33,6595.35,5,3,3,533,Potential Loyalist
+TB-21355,Todd Boyes,152,39,2502.984,4,3,1,431,Potential Loyalist
+TB-21400,Tom Boeckenhauer,208,51,27401.969999999994,4,4,5,445,Champions
+TB-21520,Tracy Blumstein,113,60,14212.457999999997,4,5,5,455,Champions
+TB-21595,Troy Blackwell,291,21,4162.677000000001,5,1,2,512,New Customers
+TB-21625,Trudy Brown,36,45,8393.004,2,4,4,244,At Risk
+TC-20980,Tamara Chand,406,36,57156.654,5,3,5,535,Need Attention
+TC-21145,Theresa Coyne,112,12,3114.78,4,1,2,412,New Customers
+TC-21295,Toby Carlisle,33,48,12800.436,2,4,4,244,At Risk
+TC-21475,Tony Chapman,159,33,3734.928,4,3,2,432,Potential Loyalist
+TC-21535,Tracy Collins,10,30,2227.674,1,2,1,121,Lost Customers
+TD-20995,Tamara Dahlen,43,48,4303.644,2,4,2,242,At Risk
+TG-21310,Toby Gnade,344,27,9175.116,5,2,4,524,Promising
+TG-21640,Trudy Glocke,120,30,6223.983000000001,4,2,3,423,Potential Loyalist
+TH-21100,Thea Hendricks,351,21,7268.472,5,1,3,513,Promising
+TH-21115,Thea Hudgings,64,27,8828.316,3,2,4,324,Need Attention
+TH-21235,Tiffany House,123,39,3066.6030000000005,4,3,2,432,Potential Loyalist
+TH-21550,Tracy Hopkins,78,39,12702.288,3,3,4,334,Need Attention
+TM-21010,Tamara Manning,109,57,8865.678,4,5,4,454,Champions
+TM-21490,Tony Molinari,136,12,3284.0339999999997,4,1,2,412,New Customers
+TN-21040,Tanja Norvell,96,36,9390.662999999999,3,3,4,334,Need Attention
+TP-21130,Theone Pippenger,14,48,13362.168,1,4,5,145,At Risk
+TP-21415,Tom Prescott,110,30,15987.0144,4,2,5,425,Promising
+TP-21565,Tracy Poddar,357,30,5809.92,5,2,3,523,Promising
+TR-21325,Toby Ritter,199,21,2027.8259999999996,4,1,1,411,New Customers
+TS-21085,Thais Sissman,364,6,14.499,5,1,1,511,New Customers
+TS-21160,Theresa Swint,511,51,6490.872000000001,5,4,3,543,Loyal
+TS-21205,Thomas Seio,204,57,16113.27,4,5,5,455,Champions
+TS-21340,Toby Swindell,232,36,2924.346,4,3,2,432,Potential Loyalist
+TS-21370,Todd Sumrall,42,45,35675.253000000004,2,4,5,245,At Risk
+TS-21430,Tom Stivers,178,21,6162.42,4,1,3,413,Promising
+TS-21505,Tony Sayre,17,42,6729.822,1,4,3,143,At Risk
+TS-21610,Troy Staebel,61,33,8461.271999999999,3,3,4,334,Need Attention
+TS-21655,Trudy Schmidt,244,42,10104.282000000001,5,4,4,544,Champions
+TT-21070,Ted Trevino,37,42,14746.806,2,4,5,245,At Risk
+TT-21220,Thomas Thornton,189,45,4281.132,4,4,2,442,Potential Loyalist
+TT-21265,Tim Taslimi,413,9,1318.5,5,1,1,511,New Customers
+TT-21460,Tonja Turnell,18,42,16094.423999999999,1,4,5,145,At Risk
+TW-21025,Tamara Willingham,70,36,15836.478,3,3,5,335,Loyal
+TZ-21580,Tracy Zic,32,35,5649.522,1,3,3,133,At Risk
+VB-21745,Victoria Brennan,60,30,6016.7880000000005,3,2,3,323,Potential Loyalist
+VD-21670,Valerie Dominguez,588,48,19326.762000000002,5,4,5,545,Champions
+VF-21715,Vicky Freymann,19,33,2543.8320000000003,1,3,1,131,Lost Customers
+VG-21790,Vivek Gonzalez,160,24,2538.03,4,2,1,421,New Customers
+VG-21805,Vivek Grady,292,18,1282.116,5,1,1,511,New Customers
+VM-21685,Valerie Mitchum,60,36,7364.598000000001,3,3,3,333,Potential Loyalist
+VM-21835,Vivian Mathis,123,24,1142.07,4,2,1,421,New Customers
+VP-21730,Victor Preis,36,15,2981.706,2,1,2,212,Hibernating Customers
+VP-21760,Victoria Pisteka,81,42,10081.578,3,4,4,344,Loyal
+VS-21820,Vivek Sundaresam,227,24,3167.9429999999998,4,2,2,422,New Customers
+VT-21700,Valerie Takahito,1006,27,5209.7880000000005,5,2,3,523,Promising
+VW-21775,Victoria Wilson,34,54,18402.113999999998,2,4,5,245,At Risk
+WB-21850,William Brown,26,115,18647.471999999998,1,5,5,155,Cannot Lose Them
+XP-21865,Xylona Preis,49,90,7252.472000000001,2,5,3,253,At Risk
+YC-21895,Yoseph Carroll,10,24,16363.05,1,2,5,125,At Risk
+YS-21880,Yana Sorensen,15,36,20161.332000000002,1,3,5,135,At Risk
+ZC-21910,Zuschuss Carroll,60,93,24077.120999999996,3,5,5,355,Loyal
+ZD-21925,Zuschuss Donatelli,208,27,4481.831999999999,4,2,2,422,New Customers

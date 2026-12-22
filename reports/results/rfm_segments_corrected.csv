@@ -1,0 +1,805 @@
+CustomerID,last_order,orders,lines,monetary,recency_days,R,F,M,code,segment,team_segment
+AA-10315,2024-06-29,15,33,16690.7,190,2,2,5,225,At Risk,Loyal
+AA-10375,2024-12-11,27,45,3169.17,25,5,5,2,552,Potential Loyalist,At Risk
+AA-10480,2024-04-15,12,36,5371.54,265,1,1,3,113,Cannot Lose Them,Potential Loyalist
+AA-10645,2024-11-05,18,54,15260.8,61,3,3,5,335,Loyal,Loyal
+AB-10015,2023-11-10,9,18,2658.47,422,1,1,1,111,Lost Customers,New Customers
+AB-10060,2024-11-06,24,54,23266.9,60,3,4,5,345,Loyal,Loyal
+AB-10105,2024-11-19,30,60,43420.7,47,4,5,5,455,Champions,At Risk
+AB-10150,2024-11-19,15,36,2900.13,47,4,2,2,422,New Customers,Hibernating Customers
+AB-10165,2024-12-20,24,44,3442.7,16,5,4,2,542,Potential Loyalist,At Risk
+AB-10255,2024-07-17,27,42,2743.6,172,2,5,1,251,Hibernating Customers,Potential Loyalist
+AB-10600,2024-11-10,12,24,4547.59,56,4,1,2,412,New Customers,Hibernating Customers
+AC-10420,2024-05-12,9,15,2777.4,238,1,1,2,112,Lost Customers,New Customers
+AC-10450,2024-12-19,21,27,16583.5,17,5,3,5,535,Need Attention,At Risk
+AC-10615,2024-12-24,15,54,7613.06,12,5,2,3,523,Promising,At Risk
+AC-10660,2024-03-23,15,18,1971.95,288,1,2,1,121,Lost Customers,New Customers
+AD-10180,2024-12-01,24,36,18320.6,35,4,4,5,445,Champions,At Risk
+AF-10870,2024-11-19,21,48,6158.72,47,4,3,3,433,Potential Loyalist,At Risk
+AF-10885,2023-11-10,12,21,2584.69,422,1,1,1,111,Lost Customers,New Customers
+AG-10270,2024-09-20,18,46,7886.18,107,3,3,3,333,Potential Loyalist,Need Attention
+AG-10300,2024-09-03,12,15,1102.64,124,2,1,1,211,Hibernating Customers,New Customers
+AG-10330,2024-12-22,15,27,1982.92,14,5,2,1,521,Promising,Lost Customers
+AG-10390,2024-09-07,15,24,602.835,120,2,2,1,221,About To Sleep,New Customers
+AG-10495,2024-10-13,24,63,7070.57,84,3,4,3,343,Need Attention,Potential Loyalist
+AG-10525,2022-09-07,12,27,4365.11,851,1,1,2,112,Lost Customers,Promising
+AG-10675,2024-09-24,21,45,10467.1,103,3,3,4,334,Need Attention,Loyal
+AG-10765,2024-10-14,12,15,511.752,83,3,1,1,311,New Customers,New Customers
+AG-10900,2024-09-25,30,63,13532.4,102,3,5,5,355,Loyal,Loyal
+AH-10030,2024-12-18,21,33,5234.1,18,5,3,3,533,Potential Loyalist,At Risk
+AH-10075,2024-11-26,30,60,9751.01,40,4,5,4,454,Champions,At Risk
+AH-10120,2024-10-31,21,48,5206.54,66,3,3,3,333,Potential Loyalist,Need Attention
+AH-10195,2024-11-05,12,24,4762.36,61,3,1,2,312,About To Sleep,Hibernating Customers
+AH-10210,2024-12-24,27,39,14416,12,5,5,5,555,Champions,At Risk
+AH-10465,2024-05-14,15,24,7486.17,236,1,2,3,123,Hibernating Customers,Promising
+AH-10585,2024-12-09,12,15,2215.51,27,5,1,1,511,New Customers,Lost Customers
+AH-10690,2023-11-15,36,69,23664.9,417,1,5,5,155,Cannot Lose Them,Champions
+AI-10855,2024-12-17,30,54,13127.4,19,5,5,5,555,Champions,At Risk
+AJ-10780,2024-10-16,21,45,14602,81,3,3,5,335,Loyal,Loyal
+AJ-10795,2024-07-17,21,63,13504.2,172,2,3,5,235,At Risk,Champions
+AJ-10945,2024-10-06,21,30,5517.72,91,3,3,3,333,Potential Loyalist,Potential Loyalist
+AJ-10960,2024-10-17,9,15,1887.74,80,3,1,1,311,New Customers,New Customers
+AM-10360,2024-12-02,15,36,2442.04,34,4,2,1,421,New Customers,Hibernating Customers
+AM-10705,2024-07-21,24,66,16992.1,168,2,4,5,245,At Risk,Champions
+AO-10810,2023-08-16,3,3,483.84,508,1,1,1,111,Lost Customers,New Customers
+AP-10720,2024-11-19,24,57,4915.66,47,4,4,2,442,Potential Loyalist,At Risk
+AP-10915,2024-09-23,30,93,9970.67,104,3,5,4,354,Loyal,Loyal
+AR-10345,2024-09-10,12,17,3184.74,117,2,1,2,212,Hibernating Customers,New Customers
+AR-10405,2024-08-27,15,21,6708.38,131,2,2,3,223,Hibernating Customers,Promising
+AR-10510,2024-12-16,15,21,794.592,20,5,2,1,521,Promising,Lost Customers
+AR-10540,2024-12-24,18,27,19825.3,12,5,3,5,535,Need Attention,At Risk
+AR-10570,2023-07-14,3,6,264.45,541,1,1,1,111,Lost Customers,New Customers
+AR-10825,2024-11-02,24,39,13570,64,3,4,5,345,Loyal,Loyal
+AS-10045,2024-10-03,21,30,9152.08,94,3,3,4,334,Need Attention,Need Attention
+AS-10090,2024-12-02,27,75,9765.93,34,4,5,4,454,Champions,At Risk
+AS-10135,2024-11-19,6,9,176.46,47,4,1,1,411,New Customers,Hibernating Customers
+AS-10225,2024-12-08,15,39,12782.4,28,5,2,4,524,Promising,At Risk
+AS-10240,2024-06-21,21,39,1753.82,198,2,3,1,231,Hibernating Customers,Potential Loyalist
+AS-10285,2024-12-11,18,24,9642.71,25,5,3,4,534,Need Attention,At Risk
+AS-10630,2024-09-29,21,36,2500.19,98,3,3,1,331,About To Sleep,About To Sleep
+AT-10435,2024-12-09,18,27,3515.44,27,5,3,2,532,Potential Loyalist,Hibernating Customers
+AT-10735,2024-12-17,30,48,11495.6,19,5,5,4,554,Champions,Cannot Lose Them
+AW-10840,2024-12-10,12,24,1948.13,26,5,1,1,511,New Customers,Lost Customers
+AW-10930,2024-11-14,21,48,8558.9,52,4,3,4,434,Need Attention,At Risk
+AY-10555,2024-12-16,12,30,1491.04,20,5,1,1,511,New Customers,Lost Customers
+AZ-10750,2024-07-23,18,36,4866.05,166,2,3,2,232,Hibernating Customers,Potential Loyalist
+BB-10990,2024-09-16,15,24,2233.02,111,2,2,1,221,About To Sleep,New Customers
+BB-11545,2024-12-02,27,60,20297.2,34,4,5,5,455,Champions,At Risk
+BC-11125,2024-06-11,27,54,8801.03,208,2,5,4,254,At Risk,Loyal
+BD-11320,2024-11-27,36,57,17155.6,39,4,5,5,455,Champions,At Risk
+BD-11500,2024-11-25,18,30,13233.7,41,4,3,5,435,Loyal,At Risk
+BD-11560,2024-03-27,6,12,961.62,284,1,1,1,111,Lost Customers,New Customers
+BD-11605,2024-09-24,22,62,9909.81,103,3,4,4,344,Loyal,Loyal
+BD-11620,2024-10-22,18,24,4614.33,75,3,3,2,332,Hibernating Customers,Hibernating Customers
+BD-11635,2024-12-21,9,15,1747.94,15,5,1,1,511,New Customers,Lost Customers
+BD-11725,2024-09-28,18,30,4579.5,99,3,3,2,332,Hibernating Customers,Hibernating Customers
+BD-11770,2024-02-06,18,30,1975.4,334,1,3,1,131,Lost Customers,Promising
+BE-11335,2024-09-02,15,27,12614,125,2,2,4,224,At Risk,Promising
+BE-11410,2024-09-23,15,15,6784.31,104,3,2,3,323,Potential Loyalist,Promising
+BE-11455,2024-04-20,18,39,5182.96,260,1,3,2,132,Hibernating Customers,Potential Loyalist
+BF-10975,2024-09-30,21,39,1799.39,97,3,3,1,331,About To Sleep,About To Sleep
+BF-11005,2024-11-21,12,30,4001.64,45,4,1,2,412,New Customers,Hibernating Customers
+BF-11020,2024-10-17,24,63,8665.52,80,3,4,4,344,Loyal,Loyal
+BF-11080,2024-12-05,9,18,818.85,31,5,1,1,511,New Customers,Lost Customers
+BF-11170,2024-12-14,33,91,20246.1,22,5,5,5,555,Champions,Cannot Lose Them
+BF-11215,2024-10-26,12,24,4755.49,71,3,1,2,312,About To Sleep,Hibernating Customers
+BF-11275,2024-11-03,9,12,2375.97,63,3,1,1,311,New Customers,New Customers
+BG-11035,2024-12-02,24,36,8396.84,34,4,4,4,444,Loyal,At Risk
+BG-11695,2024-11-24,18,24,5622.52,42,4,3,3,433,Potential Loyalist,Hibernating Customers
+BG-11740,2024-11-03,18,21,3019.07,63,3,3,2,332,Hibernating Customers,About To Sleep
+BG-18435,2024-12-29,5,12,609.88,7,5,1,1,511,New Customers,Lost Customers
+BH-11710,2024-12-07,24,72,18766.1,29,5,4,5,545,Champions,Cannot Lose Them
+BK-11260,2024-10-14,18,48,1977.41,83,3,3,1,331,About To Sleep,Potential Loyalist
+BM-11140,2024-02-26,12,48,35368.9,314,1,1,5,115,Cannot Lose Them,Champions
+BM-11575,2024-09-21,18,30,2424.49,106,3,3,1,331,About To Sleep,About To Sleep
+BM-11650,2024-11-27,33,87,21882.6,39,4,5,5,455,Champions,At Risk
+BM-11785,2024-05-26,30,42,4016.53,224,2,5,2,252,At Risk,Potential Loyalist
+BN-11470,2024-12-06,12,18,795.888,30,5,1,1,511,New Customers,Lost Customers
+BN-11515,2024-12-21,15,51,4378.03,15,5,2,2,522,Promising,At Risk
+BO-11350,2024-08-15,15,36,8048.18,143,2,2,3,223,Hibernating Customers,Potential Loyalist
+BO-11425,2024-10-16,6,6,392.49,81,3,1,1,311,New Customers,New Customers
+BP-11050,2024-10-08,15,21,2950.26,89,3,2,2,322,Hibernating Customers,About To Sleep
+BP-11095,2024-12-13,36,64,8234.96,23,5,5,4,554,Champions,Cannot Lose Them
+BP-11155,2024-10-02,18,33,5093.58,95,3,3,2,332,Hibernating Customers,Hibernating Customers
+BP-11185,2024-12-29,27,54,11027.6,7,5,5,4,554,Champions,Cannot Lose Them
+BP-11230,2024-11-21,15,18,3544.47,45,4,2,2,422,New Customers,Hibernating Customers
+BP-11290,2024-12-18,21,48,7425.47,18,5,3,3,533,Potential Loyalist,At Risk
+BS-11365,2023-06-20,15,27,31505,565,1,2,5,125,At Risk,Promising
+BS-11380,2024-12-02,15,39,11663.5,34,4,2,4,424,Promising,At Risk
+BS-11590,2024-11-25,18,30,7364.78,41,4,3,3,433,Potential Loyalist,Hibernating Customers
+BS-11665,2023-05-27,9,33,9864.33,589,1,1,4,114,Cannot Lose Them,Need Attention
+BS-11755,2024-12-29,21,42,7687.15,7,5,3,3,533,Potential Loyalist,At Risk
+BS-11800,2024-04-09,6,24,2848.29,271,1,1,2,112,Lost Customers,Promising
+BT-11305,2024-01-28,15,27,7702.97,343,1,2,3,123,Hibernating Customers,Promising
+BT-11395,2024-03-03,18,30,6559.84,308,1,3,3,133,At Risk,Promising
+BT-11440,2023-06-18,12,21,1811.63,567,1,1,1,111,Lost Customers,New Customers
+BT-11485,2023-03-11,6,9,1245.59,666,1,1,1,111,Lost Customers,New Customers
+BT-11530,2024-09-30,15,30,8053.48,97,3,2,3,323,Potential Loyalist,Potential Loyalist
+BT-11680,2024-12-10,21,60,9590.26,26,5,3,4,534,Need Attention,Cannot Lose Them
+BV-11245,2024-01-30,15,42,4569.82,341,1,2,2,122,Hibernating Customers,Potential Loyalist
+BW-11065,2024-06-01,9,9,1156.55,218,2,1,1,211,Hibernating Customers,New Customers
+BW-11110,2024-08-31,24,51,14251.1,127,2,4,5,245,At Risk,Champions
+BW-11200,2024-06-10,18,30,5215.22,209,2,3,3,233,Hibernating Customers,Potential Loyalist
+CA-11965,2024-09-25,18,30,11369.2,102,3,3,4,334,Need Attention,Need Attention
+CA-12055,2023-11-24,15,30,5039.17,408,1,2,2,122,Hibernating Customers,Promising
+CA-12265,2024-11-04,27,51,7944.86,62,3,5,3,353,Potential Loyalist,Need Attention
+CA-12310,2024-12-17,12,33,4265.86,19,5,1,2,512,New Customers,Hibernating Customers
+CA-12775,2024-09-01,21,51,9124.7,126,2,3,4,234,At Risk,Loyal
+CB-12025,2024-11-13,30,78,18228.4,53,4,5,5,455,Champions,At Risk
+CB-12415,2024-12-04,24,36,5847.6,32,5,4,3,543,Loyal,At Risk
+CB-12535,2024-06-16,24,57,12739.4,203,2,4,4,244,At Risk,Champions
+CC-12100,2023-09-29,18,39,5312.84,464,1,3,3,133,At Risk,Potential Loyalist
+CC-12145,2024-09-15,21,33,7414.95,112,2,3,3,233,Hibernating Customers,Potential Loyalist
+CC-12220,2024-12-10,36,66,11740.3,26,5,5,4,554,Champions,Cannot Lose Them
+CC-12370,2024-11-17,15,33,36387.2,49,4,2,5,425,Promising,At Risk
+CC-12430,2024-12-30,30,63,10347.1,6,5,5,4,554,Champions,Cannot Lose Them
+CC-12475,2024-11-21,27,39,4978.31,45,4,5,2,452,Potential Loyalist,Hibernating Customers
+CC-12550,2024-12-03,9,12,341.496,33,4,1,1,411,New Customers,Hibernating Customers
+CC-12610,2024-11-26,21,36,7621.89,40,4,3,3,433,Potential Loyalist,Hibernating Customers
+CC-12670,2024-12-01,21,42,6809.1,35,4,3,3,433,Potential Loyalist,At Risk
+CC-12685,2022-10-23,12,36,8562.35,805,1,1,4,114,Cannot Lose Them,Need Attention
+CD-11920,2024-11-20,15,27,6101.9,46,4,2,3,423,Potential Loyalist,Hibernating Customers
+CD-11980,2024-11-06,9,18,1919.3,60,3,1,1,311,New Customers,New Customers
+CD-12280,2024-11-18,6,39,3616.75,48,4,1,2,412,New Customers,Hibernating Customers
+CD-12790,2023-11-26,15,45,5582.2,406,1,2,3,123,Hibernating Customers,Loyal
+CG-12040,2024-11-11,18,27,2713.4,55,4,3,1,431,Potential Loyalist,About To Sleep
+CG-12520,2024-01-26,9,15,3446.34,345,1,1,2,112,Lost Customers,New Customers
+CH-12070,2023-02-08,9,12,4611.71,697,1,1,2,112,Lost Customers,New Customers
+CJ-11875,2023-12-30,3,3,49.56,372,1,1,1,111,Lost Customers,New Customers
+CJ-12010,2024-06-24,24,60,33494.9,195,2,4,5,245,At Risk,Champions
+CK-12205,2024-11-21,39,96,9464.57,45,4,5,4,454,Champions,At Risk
+CK-12325,2024-09-01,15,36,8835.96,126,2,2,4,224,At Risk,Need Attention
+CK-12595,2024-11-17,33,75,7118.25,49,4,5,3,453,Potential Loyalist,At Risk
+CK-12760,2024-10-09,27,42,4746.33,88,3,5,2,352,Potential Loyalist,Potential Loyalist
+CL-11890,2024-09-15,12,21,3786.04,112,2,1,2,212,Hibernating Customers,New Customers
+CL-12565,2024-03-21,36,84,32641.6,290,1,5,5,155,Cannot Lose Them,Champions
+CL-12700,2024-09-16,15,24,7060.76,111,2,2,3,223,Hibernating Customers,Potential Loyalist
+CM-11815,2024-08-21,18,30,5021.66,137,2,3,2,232,Hibernating Customers,New Customers
+CM-11935,2023-01-22,6,12,1696.18,714,1,1,1,111,Lost Customers,New Customers
+CM-12115,2024-12-22,12,21,4984.83,14,5,1,2,512,New Customers,Lost Customers
+CM-12160,2024-12-04,18,21,7599.94,32,5,3,3,533,Potential Loyalist,Cannot Lose Them
+CM-12190,2024-12-22,18,21,4425.43,14,5,3,2,532,Potential Loyalist,Lost Customers
+CM-12235,2023-12-10,15,24,6917.14,392,1,2,3,123,Hibernating Customers,Promising
+CM-12385,2024-11-23,12,30,26862.1,43,4,1,5,415,Promising,At Risk
+CM-12445,2023-10-20,9,27,863.97,443,1,1,1,111,Lost Customers,Promising
+CM-12655,2024-12-03,18,30,19018.7,33,4,3,5,435,Loyal,At Risk
+CM-12715,2022-03-01,12,39,11953.4,1041,1,1,4,114,Cannot Lose Them,Need Attention
+CP-12085,2024-10-09,24,42,16206.8,88,3,4,5,345,Loyal,Loyal
+CP-12340,2024-07-23,24,45,17664.8,166,2,4,5,245,At Risk,Champions
+CR-12580,2024-11-03,12,18,6446.56,63,3,1,3,313,Promising,Promising
+CR-12625,2023-09-16,9,12,1427.7,477,1,1,1,111,Lost Customers,New Customers
+CR-12730,2024-10-13,12,18,4801.65,84,3,1,2,312,About To Sleep,About To Sleep
+CR-12820,2024-10-06,9,21,4193.62,91,3,1,2,312,About To Sleep,About To Sleep
+CS-11845,2024-09-30,15,24,3836.86,97,3,2,2,322,Hibernating Customers,Hibernating Customers
+CS-11860,2024-07-21,18,21,1612.9,168,2,3,1,231,Hibernating Customers,New Customers
+CS-11950,2024-12-05,33,66,9109.64,31,5,5,4,554,Champions,Cannot Lose Them
+CS-12130,2023-08-28,12,21,2653.92,496,1,1,1,111,Lost Customers,New Customers
+CS-12175,2024-05-12,15,24,2533.37,238,1,2,1,121,Lost Customers,Promising
+CS-12250,2024-12-04,36,84,8262.65,32,5,5,4,554,Champions,Cannot Lose Them
+CS-12355,2024-12-24,33,66,9606.49,12,5,5,4,554,Champions,Cannot Lose Them
+CS-12400,2024-12-28,27,42,10955.6,8,5,5,4,554,Champions,Cannot Lose Them
+CS-12460,2024-12-03,6,18,1651.93,33,4,1,1,411,New Customers,Hibernating Customers
+CS-12490,2023-11-01,12,27,3231.69,431,1,1,2,112,Lost Customers,Promising
+CS-12505,2024-11-02,18,27,17070.2,64,3,3,5,335,Loyal,Need Attention
+CT-11995,2024-09-25,26,66,10987.4,102,3,5,4,354,Loyal,Loyal
+CV-12295,2024-04-20,15,39,8491.88,260,1,2,4,124,At Risk,Need Attention
+CV-12805,2024-12-25,27,57,7110.94,11,5,5,3,553,Potential Loyalist,At Risk
+CW-11905,2024-12-08,18,33,3409.78,28,5,3,2,532,Potential Loyalist,Hibernating Customers
+CY-12745,2024-10-31,24,33,8700.08,66,3,4,4,344,Loyal,Need Attention
+Co-12640,2023-06-29,15,24,3900.23,556,1,2,2,122,Hibernating Customers,Promising
+DA-13450,2024-01-12,12,24,470.28,359,1,1,1,111,Lost Customers,Promising
+DB-12910,2024-12-09,24,36,6514.8,27,5,4,3,543,Loyal,At Risk
+DB-12970,2024-05-03,15,42,8517.68,247,1,2,4,124,At Risk,Champions
+DB-13060,2024-12-14,21,39,13594.9,22,5,3,5,535,Need Attention,At Risk
+DB-13120,2024-11-12,21,42,8919.28,54,4,3,4,434,Need Attention,At Risk
+DB-13210,2024-12-21,30,63,6997.73,15,5,5,3,553,Potential Loyalist,At Risk
+DB-13270,2024-11-07,24,39,13967.7,59,3,4,5,345,Loyal,Loyal
+DB-13360,2024-04-10,15,18,3244.4,270,1,2,2,122,Hibernating Customers,New Customers
+DB-13405,2024-08-08,15,54,7098.07,150,2,2,3,223,Hibernating Customers,Need Attention
+DB-13555,2024-09-14,21,42,11726.4,113,2,3,4,234,At Risk,Loyal
+DB-13615,2024-11-27,21,33,5967.15,39,4,3,3,433,Potential Loyalist,Hibernating Customers
+DB-13660,2024-12-18,21,30,3465.61,18,5,3,2,532,Potential Loyalist,Hibernating Customers
+DC-12850,2024-11-23,27,54,10008.5,43,4,5,4,454,Champions,At Risk
+DC-13285,2024-12-07,15,21,3523.85,29,5,2,2,522,Promising,Lost Customers
+DD-13570,2024-11-19,18,27,808.626,47,4,3,1,431,Potential Loyalist,About To Sleep
+DE-13255,2023-01-11,15,27,7652.62,725,1,2,3,123,Hibernating Customers,Promising
+DF-13135,2023-01-30,9,18,7171.6,706,1,1,3,113,Cannot Lose Them,Promising
+DG-13300,2024-11-28,15,24,9587.45,38,4,2,4,424,Promising,At Risk
+DH-13075,2024-03-28,18,69,14798.6,283,1,3,5,135,At Risk,Champions
+DH-13675,2022-11-15,12,33,3129.29,782,1,1,2,112,Lost Customers,Potential Loyalist
+DJ-13420,2023-04-02,12,15,6037.56,644,1,1,3,113,Cannot Lose Them,Promising
+DJ-13510,2024-11-12,24,39,7505.06,54,4,4,3,443,Need Attention,Hibernating Customers
+DJ-13630,2024-12-18,9,24,10069.2,18,5,1,4,514,Promising,At Risk
+DK-12835,2024-12-09,36,81,9769.44,27,5,5,4,554,Champions,Cannot Lose Them
+DK-12895,2024-11-15,15,45,12846.5,51,4,2,5,425,Promising,At Risk
+DK-12985,2024-12-23,15,24,5061.12,13,5,2,2,522,Promising,Hibernating Customers
+DK-13090,2024-11-18,21,39,7951.67,48,4,3,3,433,Potential Loyalist,Hibernating Customers
+DK-13150,2024-12-20,6,15,2393.5,16,5,1,1,511,New Customers,Lost Customers
+DK-13225,2024-12-20,27,57,14407.2,16,5,5,5,555,Champions,Cannot Lose Them
+DK-13375,2024-12-11,24,69,9955.46,25,5,4,4,544,Champions,Cannot Lose Them
+DL-12865,2024-09-21,24,42,4509.34,106,3,4,2,342,Potential Loyalist,Potential Loyalist
+DL-12925,2024-11-03,18,42,9816.6,63,3,3,4,334,Need Attention,Loyal
+DL-13315,2024-12-08,24,51,4374.77,28,5,4,2,542,Potential Loyalist,At Risk
+DL-13330,2024-11-03,12,24,1755.06,63,3,1,1,311,New Customers,About To Sleep
+DL-13495,2024-10-15,24,36,10618,82,3,4,4,344,Loyal,Need Attention
+DM-12955,2024-09-07,21,27,3966.1,120,2,3,2,232,Hibernating Customers,New Customers
+DM-13015,2024-11-03,21,60,19035.3,63,3,3,5,335,Loyal,Loyal
+DM-13345,2024-12-08,24,39,12223.4,28,5,4,4,544,Champions,At Risk
+DM-13525,2023-09-05,9,30,4130.38,488,1,1,2,112,Lost Customers,Promising
+DN-13690,2024-05-27,21,33,6419.37,223,2,3,3,233,Hibernating Customers,Potential Loyalist
+DO-13435,2024-08-19,27,39,3900.09,139,2,5,2,252,At Risk,Potential Loyalist
+DO-13645,2024-12-04,21,35,4577.93,32,5,3,2,532,Potential Loyalist,Hibernating Customers
+DP-13000,2024-08-26,27,51,3151.91,132,2,5,2,252,At Risk,Potential Loyalist
+DP-13105,2024-12-24,24,42,6645.01,12,5,4,3,543,Loyal,At Risk
+DP-13165,2022-10-10,6,12,3175.85,818,1,1,2,112,Lost Customers,New Customers
+DP-13390,2024-01-06,27,42,16442.2,365,1,5,5,155,Cannot Lose Them,Champions
+DR-12880,2024-12-27,27,72,19584.1,9,5,5,5,555,Champions,Cannot Lose Them
+DR-12940,2024-11-10,24,39,25052.6,56,4,4,5,445,Champions,At Risk
+DS-13030,2024-09-28,12,57,5286.64,99,3,1,3,313,Promising,Potential Loyalist
+DS-13180,2024-12-07,27,60,8645.44,29,5,5,4,554,Champions,Cannot Lose Them
+DV-13045,2024-12-11,15,27,3358.45,25,5,2,2,522,Promising,Hibernating Customers
+DV-13465,2024-12-01,18,45,10024.8,35,4,3,4,434,Need Attention,At Risk
+DW-13195,2024-10-22,18,27,3242.25,75,3,3,2,332,Hibernating Customers,Hibernating Customers
+DW-13480,2024-05-27,15,33,15814.9,223,2,2,5,225,At Risk,Loyal
+DW-13540,2024-09-23,15,27,1032.24,104,3,2,1,321,About To Sleep,About To Sleep
+DW-13585,2024-05-02,21,30,3614.56,248,1,3,2,132,Hibernating Customers,Promising
+Dl-13600,2024-09-02,15,18,2266.81,125,2,2,1,221,About To Sleep,New Customers
+Dp-13240,2024-10-07,33,87,21596.3,90,3,5,5,355,Loyal,Loyal
+EA-14035,2024-07-31,39,75,8540.11,158,2,5,4,254,At Risk,Champions
+EB-13705,2024-11-12,27,36,10934.9,54,4,5,4,454,Champions,At Risk
+EB-13750,2024-11-25,30,60,9708.94,41,4,5,4,454,Champions,At Risk
+EB-13840,2024-10-01,15,24,13074.4,96,3,2,5,325,Need Attention,Need Attention
+EB-13870,2024-09-21,30,33,8301.66,106,3,5,4,354,Loyal,Need Attention
+EB-13930,2024-07-22,15,21,2833.8,167,2,2,2,222,Hibernating Customers,New Customers
+EB-13975,2024-12-30,12,18,4929.77,6,5,1,2,512,New Customers,Lost Customers
+EB-14110,2024-09-08,18,33,9213.38,119,2,3,4,234,At Risk,Need Attention
+EB-14170,2024-10-09,18,21,3558.98,88,3,3,2,332,Hibernating Customers,About To Sleep
+EC-14050,2024-11-07,15,21,1385.74,59,3,2,1,321,About To Sleep,New Customers
+ED-13885,2024-08-17,24,42,10454.8,141,2,4,4,244,At Risk,Loyal
+EG-13900,2024-12-08,15,27,5496.06,28,5,2,3,523,Promising,Hibernating Customers
+EH-13765,2024-08-17,36,96,30932.6,141,2,5,5,255,At Risk,Champions
+EH-13945,2024-05-27,24,51,2052.51,223,2,4,1,241,Hibernating Customers,Potential Loyalist
+EH-13990,2023-11-20,18,24,2477.85,412,1,3,1,131,Lost Customers,Promising
+EH-14005,2024-12-28,21,33,3658.59,8,5,3,2,532,Potential Loyalist,Hibernating Customers
+EH-14125,2024-10-19,33,58,9308.79,78,3,5,4,354,Loyal,Loyal
+EH-14185,2024-09-16,18,24,2771.65,111,2,3,1,231,Hibernating Customers,New Customers
+EJ-13720,2024-03-03,12,24,6486.52,308,1,1,3,113,Cannot Lose Them,Promising
+EJ-14155,2024-11-03,15,24,7970.07,63,3,2,3,323,Potential Loyalist,Potential Loyalist
+EK-13795,2024-11-16,12,12,3910.43,50,4,1,2,412,New Customers,Hibernating Customers
+EL-13735,2024-10-14,6,6,372.84,83,3,1,1,311,New Customers,New Customers
+EM-13810,2024-08-20,15,21,7701.03,138,2,2,3,223,Hibernating Customers,Promising
+EM-13825,2024-11-05,24,48,7018.79,61,3,4,3,343,Need Attention,Need Attention
+EM-13960,2024-08-01,15,18,2801.11,157,2,2,2,222,Hibernating Customers,New Customers
+EM-14065,2024-11-13,12,18,686.97,53,4,1,1,411,New Customers,Hibernating Customers
+EM-14095,2024-09-08,12,30,3123.13,119,2,1,2,212,Hibernating Customers,New Customers
+EM-14140,2024-11-12,18,63,13765.3,54,4,3,5,435,Loyal,At Risk
+EM-14200,2024-07-25,9,12,1100.47,164,2,1,1,211,Hibernating Customers,New Customers
+EN-13780,2024-03-18,12,27,6598.1,293,1,1,3,113,Cannot Lose Them,Promising
+EP-13915,2024-12-18,51,93,16434.2,18,5,5,5,555,Champions,Cannot Lose Them
+ER-13855,2023-11-04,9,15,3737.36,428,1,1,2,112,Lost Customers,New Customers
+ES-14020,2024-11-20,15,24,10531.4,46,4,2,4,424,Promising,At Risk
+ES-14080,2024-12-02,27,60,13973.8,34,4,5,5,455,Champions,At Risk
+FA-14230,2024-09-24,21,51,8952.16,103,3,3,4,334,Need Attention,Loyal
+FC-14245,2024-10-21,21,42,10256.2,76,3,3,4,334,Need Attention,Loyal
+FC-14335,2024-06-29,21,30,11668.1,190,2,3,4,234,At Risk,Promising
+FG-14260,2024-11-26,24,39,4891.07,40,4,4,2,442,Potential Loyalist,Hibernating Customers
+FH-14275,2024-11-23,30,63,12768.8,43,4,5,4,454,Champions,At Risk
+FH-14350,2024-06-01,12,42,6813.85,218,2,1,3,213,About To Sleep,Need Attention
+FH-14365,2024-12-25,24,39,20961.6,11,5,4,5,545,Champions,At Risk
+FM-14215,2024-12-23,30,45,7369.91,13,5,5,3,553,Potential Loyalist,At Risk
+FM-14290,2024-11-24,27,60,11208.6,42,4,5,4,454,Champions,At Risk
+FM-14380,2024-12-09,28,46,7778.53,27,5,5,3,553,Potential Loyalist,At Risk
+FO-14305,2024-11-22,30,45,8035.31,44,4,5,3,453,Potential Loyalist,At Risk
+FP-14320,2024-12-07,24,42,12140.2,29,5,4,4,544,Champions,Cannot Lose Them
+FW-14395,2024-01-02,9,9,239.25,369,1,1,1,111,Lost Customers,New Customers
+GA-14515,2024-08-03,24,42,11759.3,155,2,4,4,244,At Risk,Loyal
+GA-14725,2024-12-25,33,66,4195.15,11,5,5,2,552,Potential Loyalist,At Risk
+GB-14530,2024-10-29,33,60,4705.32,68,3,5,2,352,Potential Loyalist,Potential Loyalist
+GB-14575,2024-12-17,15,48,14148.9,19,5,2,5,525,Promising,At Risk
+GD-14590,2024-12-25,12,18,5664.21,11,5,1,3,513,Promising,Cannot Lose Them
+GG-14650,2024-11-17,27,84,13032.1,49,4,5,5,455,Champions,At Risk
+GH-14410,2024-10-16,27,51,8458.4,81,3,5,4,354,Loyal,Loyal
+GH-14425,2024-11-10,12,30,12518.5,56,4,1,4,414,Promising,At Risk
+GH-14485,2023-12-08,6,9,4083.73,394,1,1,2,112,Lost Customers,New Customers
+GH-14665,2024-12-28,6,9,440.822,8,5,1,1,511,New Customers,Lost Customers
+GK-14620,2024-09-09,27,42,19491.8,118,2,5,5,255,At Risk,Champions
+GM-14440,2024-10-08,21,33,10748.5,89,3,3,4,334,Need Attention,Need Attention
+GM-14455,2024-12-14,18,36,9235.87,22,5,3,4,534,Need Attention,At Risk
+GM-14500,2024-09-15,30,39,3767.05,112,2,5,2,252,At Risk,Potential Loyalist
+GM-14680,2024-07-31,18,33,9490.88,158,2,3,4,234,At Risk,Need Attention
+GM-14695,2024-09-04,9,33,18149.9,123,2,1,5,215,Cannot Lose Them,Loyal
+GP-14740,2022-11-26,6,15,709.59,771,1,1,1,111,Lost Customers,New Customers
+GR-14560,2021-11-21,6,15,3853.14,1141,1,1,2,112,Lost Customers,New Customers
+GT-14635,2024-11-04,9,18,28053.6,62,3,1,5,315,Promising,Promising
+GT-14710,2024-11-24,33,87,35460.4,42,4,5,5,455,Champions,At Risk
+GT-14755,2024-11-26,12,21,679.308,40,4,1,1,411,New Customers,Hibernating Customers
+GW-14605,2024-12-02,21,27,6567.06,34,4,3,3,433,Potential Loyalist,Hibernating Customers
+GZ-14470,2024-12-23,27,42,13065.5,13,5,5,5,555,Champions,At Risk
+GZ-14545,2024-07-26,15,19,7438.35,163,2,2,3,223,Hibernating Customers,Promising
+HA-14905,2024-10-22,21,30,6489.9,75,3,3,3,333,Potential Loyalist,Potential Loyalist
+HA-14920,2024-12-10,24,54,7752.47,26,5,4,3,543,Loyal,At Risk
+HD-14785,2022-11-22,9,21,754.08,775,1,1,1,111,Lost Customers,New Customers
+HE-14800,2024-12-18,12,33,2650.6,18,5,1,1,511,New Customers,Lost Customers
+HF-14995,2024-12-09,21,57,7599.49,27,5,3,3,533,Potential Loyalist,At Risk
+HG-14845,2024-11-06,15,30,2356.88,60,3,2,1,321,About To Sleep,About To Sleep
+HG-14965,2024-12-07,36,51,9742.93,29,5,5,4,554,Champions,Cannot Lose Them
+HG-15025,2024-12-24,21,33,11070.9,12,5,3,4,534,Need Attention,At Risk
+HH-15010,2024-10-19,6,18,656.004,78,3,1,1,311,New Customers,New Customers
+HJ-14875,2024-08-26,15,18,1074.3,132,2,2,1,221,About To Sleep,New Customers
+HK-14890,2024-08-01,24,45,14633.4,157,2,4,5,245,At Risk,Champions
+HL-15040,2024-11-17,18,33,38619.9,49,4,3,5,435,Loyal,At Risk
+HM-14860,2024-12-28,30,60,24710.3,8,5,5,5,555,Champions,Cannot Lose Them
+HM-14980,2024-04-27,12,21,2208.83,253,1,1,1,111,Lost Customers,New Customers
+HO-15230,2024-12-30,2,2,6.048,6,5,1,1,511,New Customers,Lost Customers
+HO-15231,2024-03-16,2,2,620.24,295,1,1,1,111,Lost Customers,New Customers
+HO-15232,2024-03-16,2,2,140.928,295,1,1,1,111,Lost Customers,New Customers
+HO-15233,2024-03-16,2,2,39.36,295,1,1,1,111,Lost Customers,New Customers
+HO-15234,2024-03-16,2,2,281.34,295,1,1,1,111,Lost Customers,New Customers
+HP-14815,2024-11-30,21,30,5970.94,36,4,3,3,433,Potential Loyalist,Hibernating Customers
+HR-14770,2024-12-17,15,39,3897.86,19,5,2,2,522,Promising,Hibernating Customers
+HR-14830,2024-07-24,21,42,15746.4,165,2,3,5,235,At Risk,Champions
+HW-14935,2024-09-04,24,60,27900.8,123,2,4,5,245,At Risk,Champions
+HZ-14950,2024-11-25,15,18,2659.56,41,4,2,1,421,New Customers,Hibernating Customers
+IG-15085,2024-10-20,12,21,2233.72,77,3,1,1,311,New Customers,New Customers
+IL-15100,2024-08-10,21,42,15122.2,148,2,3,5,235,At Risk,Champions
+IM-15055,2023-11-16,9,12,8617.89,416,1,1,4,114,Cannot Lose Them,Promising
+IM-15070,2023-12-05,21,63,14791.4,397,1,3,5,135,At Risk,Champions
+JA-15970,2024-09-29,24,72,19473.1,98,3,4,5,345,Loyal,Loyal
+JB-15400,2024-12-23,30,50,5413.69,13,5,5,3,553,Potential Loyalist,At Risk
+JB-15925,2022-12-24,9,24,2701.66,743,1,1,1,111,Lost Customers,Promising
+JB-16000,2024-11-17,21,21,1932.36,49,4,3,1,431,Potential Loyalist,Hibernating Customers
+JB-16045,2024-12-23,15,27,7554.35,13,5,2,3,523,Promising,Hibernating Customers
+JC-15340,2024-09-07,12,12,213.789,120,2,1,1,211,Hibernating Customers,New Customers
+JC-15385,2024-07-08,3,12,3174.32,181,2,1,2,212,Hibernating Customers,New Customers
+JC-15775,2024-07-25,27,48,8316.16,164,2,5,4,254,At Risk,Loyal
+JC-16105,2024-11-03,15,27,2575.73,63,3,2,1,321,About To Sleep,About To Sleep
+JD-15790,2024-09-04,15,21,6457.06,123,2,2,3,223,Hibernating Customers,Promising
+JD-15895,2023-12-01,33,96,22832.6,401,1,5,5,155,Cannot Lose Them,Champions
+JD-16015,2024-09-09,18,33,1156.29,118,2,3,1,231,Hibernating Customers,Potential Loyalist
+JD-16060,2024-03-05,9,18,2086.33,306,1,1,1,111,Lost Customers,New Customers
+JD-16150,2024-11-19,24,51,26484.1,47,4,4,5,445,Champions,At Risk
+JE-15475,2024-06-20,18,39,4166.05,199,2,3,2,232,Hibernating Customers,Potential Loyalist
+JE-15610,2024-11-12,21,60,23264.9,54,4,3,5,435,Loyal,At Risk
+JE-15715,2024-11-14,31,74,27857.1,52,4,5,5,455,Champions,At Risk
+JE-15745,2024-11-09,39,69,20282.4,57,4,5,5,455,Champions,At Risk
+JE-16165,2024-12-10,9,21,8091.74,26,5,1,3,513,Promising,Cannot Lose Them
+JF-15190,2024-10-26,21,57,6838.76,71,3,3,3,333,Potential Loyalist,Potential Loyalist
+JF-15295,2024-05-19,15,42,2865.37,231,2,2,2,222,Hibernating Customers,Potential Loyalist
+JF-15355,2024-09-16,18,48,5735.53,111,2,3,3,233,Hibernating Customers,Need Attention
+JF-15415,2024-12-28,18,42,7114.34,8,5,3,3,533,Potential Loyalist,At Risk
+JF-15490,2024-08-31,33,45,3248.75,127,2,5,2,252,At Risk,Potential Loyalist
+JF-15565,2024-11-06,24,48,12595,60,3,4,4,344,Loyal,Loyal
+JG-15115,2022-12-03,9,21,7076.03,764,1,1,3,113,Cannot Lose Them,Promising
+JG-15160,2024-12-29,33,54,19099.2,7,5,5,5,555,Champions,At Risk
+JG-15310,2024-12-28,18,33,6721.74,8,5,3,3,533,Potential Loyalist,At Risk
+JG-15805,2024-05-21,18,27,4521.05,229,2,3,2,232,Hibernating Customers,New Customers
+JH-15430,2024-12-25,12,21,927.843,11,5,1,1,511,New Customers,Lost Customers
+JH-15820,2024-07-09,18,24,1586.73,180,2,3,1,231,Hibernating Customers,New Customers
+JH-15910,2024-11-19,21,27,2878.43,47,4,3,2,432,Potential Loyalist,Hibernating Customers
+JH-15985,2024-12-01,18,42,23865,35,4,3,5,435,Loyal,At Risk
+JH-16180,2023-11-21,12,15,6769.18,411,1,1,3,113,Cannot Lose Them,Promising
+JJ-15445,2023-09-03,15,18,2127.53,490,1,2,1,121,Lost Customers,New Customers
+JJ-15760,2022-12-08,6,9,585,759,1,1,1,111,Lost Customers,New Customers
+JK-15205,2024-10-30,15,39,13281.4,67,3,2,5,325,Need Attention,Loyal
+JK-15325,2024-03-18,9,12,1151.44,293,1,1,1,111,Lost Customers,New Customers
+JK-15370,2024-11-16,24,51,8128.9,50,4,4,3,443,Need Attention,At Risk
+JK-15625,2024-10-30,21,36,11280.1,67,3,3,4,334,Need Attention,Need Attention
+JK-15640,2024-07-03,27,36,14281.3,186,2,5,5,255,At Risk,Loyal
+JK-15730,2024-10-07,30,60,14601.6,90,3,5,5,355,Loyal,Loyal
+JK-16090,2024-12-02,9,27,11243,34,4,1,4,414,Promising,At Risk
+JK-16120,2024-09-04,30,51,8797.45,123,2,5,4,254,At Risk,Loyal
+JL-15130,2024-12-22,18,36,3644.87,14,5,3,2,532,Potential Loyalist,Hibernating Customers
+JL-15175,2024-12-24,15,21,4714.57,12,5,2,2,522,Promising,Lost Customers
+JL-15235,2024-09-02,15,30,6611.1,125,2,2,3,223,Hibernating Customers,Potential Loyalist
+JL-15505,2024-11-11,18,51,9521.62,55,4,3,4,434,Need Attention,At Risk
+JL-15835,2024-12-09,33,102,29399.8,27,5,5,5,555,Champions,Cannot Lose Them
+JL-15850,2023-04-25,18,33,8175.77,621,1,3,3,133,At Risk,Potential Loyalist
+JM-15250,2024-11-23,18,57,9477.37,43,4,3,4,434,Need Attention,At Risk
+JM-15265,2024-11-23,15,39,5412.44,43,4,2,3,423,Potential Loyalist,Hibernating Customers
+JM-15535,2024-09-19,22,32,5536.95,108,2,4,3,243,At Risk,Potential Loyalist
+JM-15580,2024-12-30,15,21,911.844,6,5,2,1,521,Promising,Lost Customers
+JM-15655,2024-12-22,15,36,2594.84,14,5,2,1,521,Promising,Lost Customers
+JM-15865,2024-09-12,21,39,22875.2,115,2,3,5,235,At Risk,Loyal
+JM-16195,2024-11-03,30,57,8501.78,63,3,5,4,354,Loyal,Loyal
+JO-15145,2024-11-03,27,39,9764.85,63,3,5,4,354,Loyal,Need Attention
+JO-15280,2024-09-29,18,33,5802.82,98,3,3,3,333,Potential Loyalist,Potential Loyalist
+JO-15550,2024-05-29,15,33,3272.51,221,2,2,2,222,Hibernating Customers,Potential Loyalist
+JP-11135,2024-12-29,5,6,515.2,7,5,1,1,511,New Customers,Lost Customers
+JP-15460,2024-11-23,21,45,5007.4,43,4,3,2,432,Potential Loyalist,At Risk
+JP-15520,2024-12-22,21,48,10906.8,14,5,3,4,534,Need Attention,Cannot Lose Them
+JP-16135,2024-09-19,27,39,5123.13,108,2,5,2,252,At Risk,Potential Loyalist
+JR-15670,2023-05-16,6,9,3469.97,600,1,1,2,112,Lost Customers,New Customers
+JR-15700,2024-10-23,3,3,2591.64,74,3,1,1,311,New Customers,New Customers
+JR-16210,2024-11-27,15,30,6605.06,39,4,2,3,423,Potential Loyalist,Hibernating Customers
+JS-13215,2024-09-26,2,2,19.98,101,3,1,1,311,New Customers,New Customers
+JS-15595,2024-09-02,12,24,4252.96,125,2,1,2,212,Hibernating Customers,New Customers
+JS-15685,2024-11-18,12,33,3393.19,48,4,1,2,412,New Customers,Hibernating Customers
+JS-15880,2023-07-14,15,27,11604.1,541,1,2,4,124,At Risk,Promising
+JS-15940,2023-09-23,15,24,1407.51,470,1,2,1,121,Lost Customers,Promising
+JS-16030,2024-12-02,18,54,7549.48,34,4,3,3,433,Potential Loyalist,At Risk
+JT-12540,2024-03-19,2,2,144.588,292,1,1,1,111,Lost Customers,New Customers
+JW-15220,2024-11-18,21,62,24289.8,48,4,3,5,435,Loyal,At Risk
+JW-15955,2024-12-25,21,33,3732.26,11,5,3,2,532,Potential Loyalist,Hibernating Customers
+JW-16075,2023-09-25,12,21,4286.19,468,1,1,2,112,Lost Customers,New Customers
+KA-16525,2024-11-24,21,33,4558.52,42,4,3,2,432,Potential Loyalist,Hibernating Customers
+KB-16240,2024-12-26,21,30,9457.84,10,5,3,4,534,Need Attention,At Risk
+KB-16315,2024-03-09,27,66,4708.39,302,1,5,2,152,At Risk,Potential Loyalist
+KB-16405,2024-09-04,9,27,2726.46,123,2,1,1,211,Hibernating Customers,New Customers
+KB-16585,2024-05-14,36,69,8234.23,236,1,5,4,154,Cannot Lose Them,Champions
+KB-16600,2024-12-29,21,27,2951.77,7,5,3,2,532,Potential Loyalist,Hibernating Customers
+KC-16255,2023-11-18,18,30,6362.86,414,1,3,3,133,At Risk,Promising
+KC-16540,2024-09-24,12,15,11724.8,103,3,1,4,314,Promising,Promising
+KC-16675,2024-11-03,12,21,3438.15,63,3,1,2,312,About To Sleep,About To Sleep
+KD-16270,2023-09-02,15,48,24847.1,491,1,2,5,125,At Risk,Champions
+KD-16345,2024-11-19,18,30,5666.89,47,4,3,3,433,Potential Loyalist,Hibernating Customers
+KD-16495,2024-09-09,36,84,24543.8,118,2,5,5,255,At Risk,Champions
+KD-16615,2024-03-16,15,39,6730.53,295,1,2,3,123,Hibernating Customers,Potential Loyalist
+KE-16420,2024-12-04,24,45,5060.19,32,5,4,2,542,Potential Loyalist,At Risk
+KF-16285,2024-09-24,21,54,31812.8,103,3,3,5,335,Loyal,Loyal
+KH-16330,2024-11-20,24,54,9938.59,46,4,4,4,444,Loyal,At Risk
+KH-16360,2024-12-29,18,42,9301.84,7,5,3,4,534,Need Attention,Cannot Lose Them
+KH-16510,2024-12-08,21,69,17858.6,28,5,3,5,535,Need Attention,Cannot Lose Them
+KH-16630,2024-11-02,27,51,11756.9,64,3,5,4,354,Loyal,Loyal
+KH-16690,2024-12-28,21,45,17972.4,8,5,3,5,535,Need Attention,At Risk
+KL-16555,2024-12-14,24,66,15049.5,22,5,4,5,545,Champions,Cannot Lose Them
+KL-16645,2024-11-13,36,87,42525.7,53,4,5,5,455,Champions,At Risk
+KM-16225,2024-12-16,18,57,6782.87,20,5,3,3,533,Potential Loyalist,At Risk
+KM-16375,2024-11-04,24,60,16860.6,62,3,4,5,345,Loyal,Loyal
+KM-16660,2024-12-15,15,27,1360.61,21,5,2,1,521,Promising,Lost Customers
+KM-16720,2024-12-02,24,84,14728.4,34,4,4,5,445,Champions,At Risk
+KN-16390,2024-12-11,27,51,7851.82,25,5,5,3,553,Potential Loyalist,At Risk
+KN-16450,2024-11-08,15,24,6515.89,58,3,2,3,323,Potential Loyalist,Potential Loyalist
+KN-16705,2024-09-23,24,45,6841.74,104,3,4,3,343,Need Attention,Need Attention
+KS-16300,2024-03-10,9,12,265.416,301,1,1,1,111,Lost Customers,New Customers
+KT-16465,2023-12-04,21,42,9171.3,398,1,3,4,134,At Risk,Champions
+KT-16480,2024-09-21,30,39,13926.3,106,3,5,5,355,Loyal,Loyal
+KW-16435,2024-09-25,15,30,13249.6,102,3,2,5,325,Need Attention,Need Attention
+KW-16570,2022-11-20,12,15,1347.29,777,1,1,1,111,Lost Customers,New Customers
+LA-16780,2024-07-29,33,78,26019.7,160,2,5,5,255,At Risk,Champions
+LB-16735,2024-11-12,9,9,150.564,54,4,1,1,411,New Customers,Hibernating Customers
+LB-16795,2024-07-31,24,72,14957,158,2,4,5,245,At Risk,Champions
+LC-16870,2024-12-03,24,90,7742.11,33,4,4,3,443,Need Attention,At Risk
+LC-16885,2024-12-14,36,69,22989.4,22,5,5,5,555,Champions,Cannot Lose Them
+LC-16930,2024-11-19,24,42,13478.8,47,4,4,5,445,Champions,At Risk
+LC-16960,2023-10-20,12,21,9739.88,443,1,1,4,114,Cannot Lose Them,Promising
+LC-17050,2024-11-06,15,27,6285.19,60,3,2,3,323,Potential Loyalist,Potential Loyalist
+LC-17140,2024-12-17,27,57,7900.75,19,5,5,3,553,Potential Loyalist,At Risk
+LD-16855,2023-06-26,3,3,15.912,559,1,1,1,111,Lost Customers,New Customers
+LD-17005,2023-11-11,12,21,5885.8,421,1,1,3,113,Cannot Lose Them,Promising
+LE-16810,2024-12-09,18,27,4408.35,27,5,3,2,532,Potential Loyalist,Hibernating Customers
+LF-17185,2024-12-08,21,48,11791.5,28,5,3,4,534,Need Attention,Cannot Lose Them
+LH-16750,2024-08-01,9,9,862.278,157,2,1,1,211,Hibernating Customers,New Customers
+LH-16900,2024-12-09,27,45,6886,27,5,5,3,553,Potential Loyalist,At Risk
+LH-17020,2024-05-05,12,18,954.717,245,1,1,1,111,Lost Customers,New Customers
+LH-17155,2023-12-10,27,57,5219.07,392,1,5,3,153,At Risk,Potential Loyalist
+LL-16840,2024-04-25,18,36,8223.61,255,1,3,3,133,At Risk,Potential Loyalist
+LM-17065,2023-12-04,15,21,4040.32,398,1,2,2,122,Hibernating Customers,New Customers
+LO-17170,2024-12-28,15,27,1933.05,8,5,2,1,521,Promising,Lost Customers
+LP-17080,2024-11-20,12,27,2269.82,46,4,1,1,411,New Customers,About To Sleep
+LP-17095,2024-12-21,21,45,10960.2,15,5,3,4,534,Need Attention,Cannot Lose Them
+LR-16915,2024-12-04,18,48,15428.7,32,5,3,5,535,Need Attention,At Risk
+LR-17035,2024-08-20,15,36,5637.92,138,2,2,3,223,Hibernating Customers,Potential Loyalist
+LS-16945,2024-07-05,18,42,8535.81,184,2,3,4,234,At Risk,Loyal
+LS-16975,2024-12-10,27,66,8966.02,26,5,5,4,554,Champions,Cannot Lose Them
+LS-17200,2024-09-25,18,42,3030.77,102,3,3,2,332,Hibernating Customers,Potential Loyalist
+LS-17230,2022-11-14,9,18,1106.64,783,1,1,1,111,Lost Customers,New Customers
+LS-17245,2024-11-26,18,36,3024.41,40,4,3,2,432,Potential Loyalist,Hibernating Customers
+LT-16765,2024-12-04,9,9,989.628,32,5,1,1,511,New Customers,Lost Customers
+LT-17110,2024-11-26,24,42,8808.76,40,4,4,4,444,Loyal,At Risk
+LW-16825,2024-10-03,15,45,6714.18,94,3,2,3,323,Potential Loyalist,Need Attention
+LW-16990,2024-11-27,18,33,9690.92,39,4,3,4,434,Need Attention,At Risk
+LW-17125,2024-06-08,9,15,3777.12,211,2,1,2,212,Hibernating Customers,New Customers
+LW-17215,2024-12-09,21,45,16261.5,27,5,3,5,535,Need Attention,At Risk
+MA-17560,2024-10-27,33,102,12897.5,70,3,5,5,355,Loyal,Loyal
+MA-17995,2024-06-27,18,36,7359.85,192,2,3,3,233,Hibernating Customers,Potential Loyalist
+MB-17305,2024-11-12,30,57,4646.11,54,4,5,2,452,Potential Loyalist,At Risk
+MB-18085,2024-11-16,21,30,4284.69,50,4,3,2,432,Potential Loyalist,Hibernating Customers
+MC-17275,2024-10-15,24,39,8177.95,82,3,4,3,343,Need Attention,Potential Loyalist
+MC-17425,2023-11-26,15,30,13296.4,406,1,2,5,125,At Risk,Promising
+MC-17575,2024-12-03,24,33,3911.68,33,4,4,2,442,Potential Loyalist,Hibernating Customers
+MC-17590,2024-11-09,18,51,7278.2,57,4,3,3,433,Potential Loyalist,At Risk
+MC-17605,2024-09-09,24,54,6774.58,118,2,4,3,243,At Risk,Need Attention
+MC-17635,2024-06-24,12,24,2385.46,195,2,1,1,211,Hibernating Customers,New Customers
+MC-17845,2024-12-29,21,42,11417.1,7,5,3,4,534,Need Attention,Cannot Lose Them
+MC-18100,2024-11-19,30,57,6656.94,47,4,5,3,453,Potential Loyalist,At Risk
+MC-18130,2023-12-26,15,33,4745.99,376,1,2,2,122,Hibernating Customers,Potential Loyalist
+MD-17350,2024-09-04,21,51,11299.1,123,2,3,4,234,At Risk,Loyal
+MD-17860,2024-11-24,15,24,3614.73,42,4,2,2,422,New Customers,Hibernating Customers
+ME-17320,2024-11-18,30,66,31991.2,48,4,5,5,455,Champions,At Risk
+ME-17725,2024-12-02,24,39,5725.36,34,4,4,3,443,Need Attention,Hibernating Customers
+ME-18010,2024-09-29,12,18,3770.83,98,3,1,2,312,About To Sleep,About To Sleep
+MF-17665,2023-11-04,15,24,2811.12,428,1,2,2,122,Hibernating Customers,Promising
+MF-18250,2024-12-23,15,36,5274.9,13,5,2,3,523,Promising,At Risk
+MG-17650,2024-12-01,21,42,11355.8,35,4,3,4,434,Need Attention,At Risk
+MG-17680,2024-09-29,12,30,7050.56,98,3,1,3,313,Promising,Potential Loyalist
+MG-17695,2023-06-23,9,21,4026.85,562,1,1,2,112,Lost Customers,New Customers
+MG-17875,2024-09-05,15,21,3728.5,122,2,2,2,222,Hibernating Customers,New Customers
+MG-17890,2024-09-22,27,39,2329.15,105,3,5,1,351,Potential Loyalist,About To Sleep
+MG-18145,2024-10-07,12,24,9184.63,90,3,1,4,314,Promising,Need Attention
+MG-18205,2024-04-10,3,6,50.217,270,1,1,1,111,Lost Customers,New Customers
+MH-17290,2024-09-02,18,39,7182.07,125,2,3,3,233,Hibernating Customers,Potential Loyalist
+MH-17440,2023-12-19,12,27,1200.05,383,1,1,1,111,Lost Customers,Promising
+MH-17455,2024-10-06,24,33,7368.55,91,3,4,3,343,Need Attention,Potential Loyalist
+MH-17620,2024-07-28,12,18,3758.4,161,2,1,2,212,Hibernating Customers,New Customers
+MH-17785,2024-09-23,21,33,6611.33,104,3,3,3,333,Potential Loyalist,Potential Loyalist
+MH-18025,2024-11-11,15,30,8954.84,55,4,2,4,424,Promising,At Risk
+MH-18115,2024-12-25,27,66,16509.3,11,5,5,5,555,Champions,Cannot Lose Them
+MJ-17740,2024-12-08,21,45,18962.2,28,5,3,5,535,Need Attention,At Risk
+MK-17905,2024-12-02,24,51,6907.1,34,4,4,3,443,Need Attention,At Risk
+MK-18160,2024-05-04,12,33,3094.81,246,1,1,2,112,Lost Customers,Potential Loyalist
+MK-19560,2024-12-02,7,8,225.696,34,4,1,1,411,New Customers,Hibernating Customers
+ML-17395,2024-10-22,27,60,8168.53,75,3,5,3,353,Potential Loyalist,Potential Loyalist
+ML-17410,2024-11-06,18,45,8764.5,60,3,3,4,334,Need Attention,Loyal
+ML-17755,2024-12-01,21,39,6215.74,35,4,3,3,433,Potential Loyalist,Hibernating Customers
+ML-18040,2024-10-12,9,12,2226.25,85,3,1,1,311,New Customers,New Customers
+ML-18265,2024-09-21,6,9,486.696,106,3,1,1,311,New Customers,New Customers
+MM-17260,2024-07-15,12,18,3942.07,174,2,1,2,212,Hibernating Customers,New Customers
+MM-17920,2024-12-23,33,48,11382.2,13,5,5,4,554,Champions,Cannot Lose Them
+MM-18055,2024-10-30,24,57,8249.64,67,3,4,4,344,Loyal,Loyal
+MM-18280,2024-10-06,27,36,2326.24,91,3,5,1,351,Potential Loyalist,About To Sleep
+MN-17935,2024-11-26,18,30,7433.84,40,4,3,3,433,Potential Loyalist,Hibernating Customers
+MO-17500,2024-10-19,12,15,2767.46,78,3,1,1,311,New Customers,New Customers
+MO-17800,2024-09-17,24,33,5061.08,110,2,4,2,242,At Risk,Potential Loyalist
+MO-17950,2024-07-03,6,12,462.864,186,2,1,1,211,Hibernating Customers,New Customers
+MP-17470,2023-01-11,21,42,9618.4,725,1,3,4,134,At Risk,Champions
+MP-17965,2024-10-19,27,64,12166.1,78,3,5,4,354,Loyal,Loyal
+MP-18175,2024-12-14,27,57,15263.8,22,5,5,5,555,Champions,Cannot Lose Them
+MR-17545,2024-08-27,12,18,1917.53,131,2,1,1,211,Hibernating Customers,New Customers
+MS-17365,2024-04-01,30,72,22331.1,279,1,5,5,155,Cannot Lose Them,Champions
+MS-17530,2023-10-22,12,21,1426.97,441,1,1,1,111,Lost Customers,New Customers
+MS-17710,2023-11-12,18,45,4840.21,420,1,3,2,132,Hibernating Customers,Potential Loyalist
+MS-17770,2024-08-31,27,57,9434.03,127,2,5,4,254,At Risk,Champions
+MS-17830,2023-10-04,12,15,1111.04,459,1,1,1,111,Lost Customers,New Customers
+MS-17980,2024-12-04,18,33,2565.35,32,5,3,1,531,Potential Loyalist,Lost Customers
+MT-17815,2024-11-11,18,30,8670.42,55,4,3,4,434,Need Attention,At Risk
+MT-18070,2024-06-10,12,33,3958.35,209,2,1,2,212,Hibernating Customers,Potential Loyalist
+MV-17485,2024-12-03,27,45,4680.15,33,4,5,2,452,Potential Loyalist,At Risk
+MV-18190,2024-12-11,21,33,5203.72,25,5,3,2,532,Potential Loyalist,Hibernating Customers
+MW-18220,2024-12-13,21,42,16025.7,23,5,3,5,535,Need Attention,At Risk
+MW-18235,2024-11-16,6,9,15761.6,50,4,1,5,415,Promising,Cannot Lose Them
+MY-17380,2024-12-01,21,39,6762.85,35,4,3,3,433,Potential Loyalist,Hibernating Customers
+MY-18295,2024-10-20,33,63,12458.1,77,3,5,4,354,Loyal,Loyal
+MZ-17335,2024-11-30,12,18,1780.82,36,4,1,1,411,New Customers,Hibernating Customers
+MZ-17515,2024-03-23,18,30,7694.72,288,1,3,3,133,At Risk,Promising
+NB-18580,2021-10-22,6,6,821.616,1171,1,1,1,111,Lost Customers,New Customers
+NB-18655,2024-12-11,27,51,5917.8,25,5,5,3,553,Potential Loyalist,At Risk
+NC-18340,2024-05-20,15,51,7384.21,230,2,2,3,223,Hibernating Customers,Need Attention
+NC-18415,2024-11-19,18,42,6656.97,47,4,3,3,433,Potential Loyalist,At Risk
+NC-18535,2024-12-24,21,45,24725.2,12,5,3,5,535,Need Attention,At Risk
+NC-18625,2024-06-09,15,27,5465.23,210,2,2,3,223,Hibernating Customers,Potential Loyalist
+NC-19470,2024-12-02,6,6,382.144,34,4,1,1,411,New Customers,Hibernating Customers
+ND-18370,2024-12-03,27,54,12978.4,33,4,5,5,455,Champions,At Risk
+ND-18460,2024-06-30,18,24,8680.36,189,2,3,4,234,At Risk,Promising
+NF-18385,2024-10-12,21,42,24968.5,85,3,3,5,335,Loyal,Loyal
+NF-18475,2023-07-23,12,12,1131.49,532,1,1,1,111,Lost Customers,New Customers
+NF-18595,2024-09-07,24,44,11066,120,2,4,4,244,At Risk,Loyal
+NG-18355,2024-11-12,15,48,5608.74,54,4,2,3,423,Potential Loyalist,At Risk
+NG-18430,2024-11-12,15,27,4187.81,54,4,2,2,422,New Customers,Hibernating Customers
+NH-18610,2024-06-24,21,33,8019.87,195,2,3,3,233,Hibernating Customers,Potential Loyalist
+NK-18490,2024-10-21,21,33,1716.14,76,3,3,1,331,About To Sleep,About To Sleep
+NL-18310,2024-11-02,12,30,4254.27,64,3,1,2,312,About To Sleep,Hibernating Customers
+NM-18445,2024-07-23,21,42,19378,166,2,3,5,235,At Risk,Champions
+NM-18520,2024-04-30,30,45,6485.94,250,1,5,3,153,At Risk,Loyal
+NP-18325,2024-12-05,18,63,16588.9,31,5,3,5,535,Need Attention,Cannot Lose Them
+NP-18670,2024-11-02,15,30,11725.2,64,3,2,4,324,Need Attention,Need Attention
+NP-18685,2023-11-19,18,21,3686.09,413,1,3,2,132,Hibernating Customers,New Customers
+NP-18700,2024-08-14,21,39,23709.5,144,2,3,5,235,At Risk,Loyal
+NR-18550,2024-06-03,15,39,7101.83,216,2,2,3,223,Hibernating Customers,Potential Loyalist
+NS-18505,2024-12-24,12,45,7727.59,12,5,1,3,513,Promising,At Risk
+NS-18640,2024-07-09,39,78,8894.47,180,2,5,4,254,At Risk,Champions
+NW-18400,2024-07-11,21,66,21702,178,2,3,5,235,At Risk,Champions
+NZ-18565,2024-10-06,27,60,7464.93,91,3,5,3,353,Potential Loyalist,Potential Loyalist
+ON-18715,2023-11-15,27,45,4702.56,417,1,5,2,152,At Risk,Potential Loyalist
+OT-18730,2024-10-26,15,30,11455.9,71,3,2,4,324,Need Attention,Need Attention
+PA-19060,2024-09-18,18,21,2188.22,109,2,3,1,231,Hibernating Customers,New Customers
+PB-18805,2024-12-05,9,30,2221.07,31,5,1,1,511,New Customers,Lost Customers
+PB-19105,2024-11-03,12,15,2064.97,63,3,1,1,311,New Customers,New Customers
+PB-19150,2024-09-24,24,33,4370.85,103,3,4,2,342,Potential Loyalist,Hibernating Customers
+PB-19210,2023-02-11,6,6,398.214,694,1,1,1,111,Lost Customers,New Customers
+PC-18745,2024-12-28,12,15,5496.19,8,5,1,3,513,Promising,Cannot Lose Them
+PC-19000,2022-08-01,6,9,3184.46,888,1,1,2,112,Lost Customers,New Customers
+PF-19120,2022-09-17,12,57,27188.6,841,1,1,5,115,Cannot Lose Them,Champions
+PF-19165,2024-06-17,18,30,8310,202,2,3,4,234,At Risk,Promising
+PF-19225,2024-09-07,15,30,6618.38,120,2,2,3,223,Hibernating Customers,Potential Loyalist
+PG-18820,2024-11-24,39,78,9260.72,42,4,5,4,454,Champions,At Risk
+PG-18895,2024-11-03,27,51,5961.49,63,3,5,3,353,Potential Loyalist,Need Attention
+PH-18790,2024-10-21,3,6,2188.94,76,3,1,1,311,New Customers,New Customers
+PJ-18835,2024-11-21,24,39,3660.27,45,4,4,2,442,Potential Loyalist,Hibernating Customers
+PJ-19015,2024-08-18,21,30,5472.7,140,2,3,3,233,Hibernating Customers,Potential Loyalist
+PK-18910,2023-09-03,6,9,4323.46,490,1,1,2,112,Lost Customers,New Customers
+PK-19075,2024-12-21,36,75,25940.8,15,5,5,5,555,Champions,Cannot Lose Them
+PL-18925,2024-12-15,15,24,718.443,21,5,2,1,521,Promising,Lost Customers
+PM-18940,2023-12-09,9,12,4216.21,393,1,1,2,112,Lost Customers,New Customers
+PM-19135,2024-11-09,12,21,12347,57,4,1,4,414,Promising,Cannot Lose Them
+PN-18775,2024-11-30,24,39,4401.46,36,4,4,2,442,Potential Loyalist,Hibernating Customers
+PO-18850,2024-12-26,33,66,22421.5,10,5,5,5,555,Champions,Cannot Lose Them
+PO-18865,2024-12-30,21,39,7479.64,6,5,3,3,533,Potential Loyalist,At Risk
+PO-19180,2024-07-23,27,54,14679.1,166,2,5,5,255,At Risk,Champions
+PO-19195,2024-10-05,15,30,3170.57,92,3,2,2,322,Hibernating Customers,Hibernating Customers
+PP-18955,2024-09-24,30,102,21757.8,103,3,5,5,355,Loyal,Loyal
+PR-18880,2024-11-24,15,36,5520.53,42,4,2,3,423,Potential Loyalist,Hibernating Customers
+PS-18760,2024-09-14,18,63,6544.44,113,2,3,3,233,Hibernating Customers,Potential Loyalist
+PS-18970,2024-10-22,24,39,3835.92,75,3,4,2,342,Potential Loyalist,Hibernating Customers
+PS-19045,2024-05-08,21,39,20530.9,242,1,3,5,135,At Risk,Need Attention
+PT-19090,2024-10-20,12,21,481.716,77,3,1,1,311,New Customers,New Customers
+PV-18985,2024-10-02,15,39,8628.14,95,3,2,4,324,Need Attention,Need Attention
+PW-19030,2024-11-14,30,39,10364.7,52,4,5,4,454,Champions,At Risk
+PW-19240,2023-09-22,21,36,11767.2,471,1,3,4,134,At Risk,Need Attention
+QJ-19255,2024-12-05,27,39,18325,31,5,5,5,555,Champions,At Risk
+RA-19285,2024-12-25,27,51,7853.72,11,5,5,3,553,Potential Loyalist,At Risk
+RA-19885,2024-11-17,21,45,11496.9,49,4,3,4,434,Need Attention,At Risk
+RA-19915,2024-12-18,27,66,14380.6,18,5,5,5,555,Champions,Cannot Lose Them
+RA-19945,2024-10-30,15,27,5060.77,67,3,2,2,322,Hibernating Customers,Hibernating Customers
+RB-19330,2024-10-23,6,18,3024.59,74,3,1,2,312,About To Sleep,About To Sleep
+RB-19360,2024-09-25,18,54,45352,102,3,3,5,335,Loyal,Loyal
+RB-19435,2024-12-11,24,48,7989.26,25,5,4,3,543,Loyal,At Risk
+RB-19465,2024-12-21,36,69,14146.4,15,5,5,5,555,Champions,Cannot Lose Them
+RB-19570,2024-12-05,15,27,1585.64,31,5,2,1,521,Promising,Lost Customers
+RB-19645,2023-03-22,15,21,663.252,655,1,2,1,121,Lost Customers,New Customers
+RB-19705,2024-11-06,12,21,6202.35,60,3,1,3,313,Promising,Promising
+RB-19795,2024-11-28,24,54,16899.9,38,4,4,5,445,Champions,At Risk
+RC-19825,2023-12-26,18,30,2899.23,376,1,3,2,132,Hibernating Customers,Promising
+RC-19960,2024-09-11,18,33,2657.26,116,2,3,1,231,Hibernating Customers,Potential Loyalist
+RD-19480,2024-10-19,24,45,12818.8,78,3,4,4,344,Loyal,Loyal
+RD-19585,2024-07-03,30,57,8738.68,186,2,5,4,254,At Risk,Champions
+RD-19660,2024-09-07,15,15,8359.9,120,2,2,4,224,At Risk,Promising
+RD-19720,2024-12-09,30,60,4259.21,27,5,5,2,552,Potential Loyalist,At Risk
+RD-19810,2024-12-16,24,48,3412.85,20,5,4,2,542,Potential Loyalist,At Risk
+RD-19900,2024-09-07,27,63,9401.77,120,2,5,4,254,At Risk,Champions
+RD-19930,2024-11-18,12,30,2912.83,48,4,1,2,412,New Customers,Hibernating Customers
+RE-19405,2021-12-29,3,3,145.08,1103,1,1,1,111,Lost Customers,New Customers
+RE-19450,2024-03-03,15,27,2630.09,308,1,2,1,121,Lost Customers,Promising
+RF-19345,2023-12-05,24,48,9927.45,397,1,4,4,144,Cannot Lose Them,Champions
+RF-19735,2024-10-02,21,42,7023.89,95,3,3,3,333,Potential Loyalist,Need Attention
+RF-19840,2024-12-24,24,33,2835.67,12,5,4,2,542,Potential Loyalist,Hibernating Customers
+RH-19495,2024-11-28,15,24,10864.1,38,4,2,4,424,Promising,At Risk
+RH-19510,2023-09-19,18,36,20937.5,474,1,3,5,135,At Risk,Need Attention
+RH-19555,2023-07-29,6,9,2221.15,526,1,1,1,111,Lost Customers,New Customers
+RH-19600,2023-07-14,9,33,6257.22,541,1,1,3,113,Cannot Lose Them,Potential Loyalist
+RK-19300,2024-09-02,9,24,4380.58,125,2,1,2,212,Hibernating Customers,New Customers
+RL-19615,2024-08-31,24,72,18704.7,127,2,4,5,245,At Risk,Champions
+RM-19375,2024-01-19,18,27,4360.42,352,1,3,2,132,Hibernating Customers,Promising
+RM-19675,2024-12-24,15,33,17937.3,12,5,2,5,525,Promising,At Risk
+RM-19750,2024-03-06,3,6,295.05,305,1,1,1,111,Lost Customers,New Customers
+RO-19780,2024-11-25,21,36,11446.4,41,4,3,4,434,Need Attention,At Risk
+RP-19270,2023-08-21,12,36,2863.94,503,1,1,2,112,Lost Customers,Potential Loyalist
+RP-19390,2024-11-27,36,75,15459.3,39,4,5,5,455,Champions,At Risk
+RP-19855,2024-12-02,24,45,6512.15,34,4,4,3,443,Need Attention,At Risk
+RR-19315,2024-12-11,6,12,1847.8,25,5,1,1,511,New Customers,Lost Customers
+RR-19525,2024-07-13,18,30,9906.79,176,2,3,4,234,At Risk,Promising
+RS-19420,2024-10-15,15,27,9663.87,82,3,2,4,324,Need Attention,Need Attention
+RS-19765,2024-11-24,24,42,12479.3,42,4,4,4,444,Loyal,At Risk
+RS-19870,2024-12-11,6,9,66.984,25,5,1,1,511,New Customers,Lost Customers
+RW-19540,2024-09-01,21,69,22192.2,126,2,3,5,235,At Risk,Champions
+RW-19630,2024-10-02,27,48,9839.24,95,3,5,4,354,Loyal,Loyal
+RW-19690,2024-10-12,15,45,10486.9,85,3,2,4,324,Need Attention,Loyal
+SA-20830,2024-10-28,30,63,14302,69,3,5,5,355,Loyal,Loyal
+SB-20170,2024-06-12,9,21,4044.06,207,2,1,2,212,Hibernating Customers,New Customers
+SB-20185,2024-06-25,18,36,19233,194,2,3,5,235,At Risk,Loyal
+SB-20290,2024-11-13,21,51,24173.7,53,4,3,5,435,Loyal,At Risk
+SC-20020,2022-11-10,15,51,10088.9,787,1,2,4,124,At Risk,Champions
+SC-20050,2024-11-20,27,45,13873.7,46,4,5,5,455,Champions,At Risk
+SC-20095,2024-01-15,27,66,42427,356,1,5,5,155,Cannot Lose Them,Champions
+SC-20230,2024-08-03,12,33,13115.9,155,2,1,5,215,Cannot Lose Them,Loyal
+SC-20260,2024-11-14,27,58,11216.1,52,4,5,4,454,Champions,At Risk
+SC-20305,2024-12-01,21,36,11937.2,35,4,3,4,434,Need Attention,At Risk
+SC-20380,2024-11-30,27,60,17977.6,36,4,5,5,455,Champions,At Risk
+SC-20440,2024-11-24,21,30,5624.99,42,4,3,3,433,Potential Loyalist,Hibernating Customers
+SC-20575,2024-09-29,15,21,2708.18,98,3,2,1,321,About To Sleep,New Customers
+SC-20680,2024-08-26,18,24,3763.92,132,2,3,2,232,Hibernating Customers,New Customers
+SC-20695,2024-10-02,30,42,7729.22,95,3,5,3,353,Potential Loyalist,Need Attention
+SC-20725,2024-06-26,33,78,15678.6,193,2,5,5,255,At Risk,Champions
+SC-20770,2024-11-19,21,63,13478,47,4,3,5,435,Loyal,At Risk
+SC-20800,2024-11-30,12,15,837.768,36,4,1,1,411,New Customers,Hibernating Customers
+SC-20845,2024-08-21,6,12,841.896,137,2,1,1,211,Hibernating Customers,New Customers
+SD-20485,2024-06-13,27,63,18363.3,206,2,5,5,255,At Risk,Champions
+SE-20110,2024-12-21,33,57,36628.3,15,5,5,5,555,Champions,Cannot Lose Them
+SF-20065,2024-11-01,21,27,2290.64,65,3,3,1,331,About To Sleep,About To Sleep
+SF-20200,2024-11-01,27,45,10268.4,65,3,5,4,354,Loyal,Loyal
+SF-20965,2024-11-12,27,51,10009.6,54,4,5,4,454,Champions,At Risk
+SG-20080,2024-12-22,9,33,10219.7,14,5,1,4,514,Promising,At Risk
+SG-20470,2024-06-30,24,42,5654.39,189,2,4,3,243,At Risk,Need Attention
+SG-20605,2024-09-13,18,39,9374.5,114,2,3,4,234,At Risk,Need Attention
+SG-20890,2024-05-18,9,15,143.838,232,2,1,1,211,Hibernating Customers,New Customers
+SH-19975,2024-12-01,39,87,10220.5,35,4,5,4,454,Champions,At Risk
+SH-20395,2024-12-07,30,45,6542.15,29,5,5,3,553,Potential Loyalist,At Risk
+SH-20635,2022-11-26,6,6,6289.18,771,1,1,3,113,Cannot Lose Them,Promising
+SJ-20125,2024-09-26,36,72,11849,101,3,5,4,354,Loyal,Loyal
+SJ-20215,2024-12-01,18,30,4023.11,35,4,3,2,432,Potential Loyalist,Hibernating Customers
+SJ-20500,2024-04-21,15,21,3956.33,259,1,2,2,122,Hibernating Customers,New Customers
+SK-19990,2024-12-22,9,15,2650.23,14,5,1,1,511,New Customers,Lost Customers
+SL-20155,2024-10-21,21,27,9159.04,76,3,3,4,334,Need Attention,Need Attention
+SM-20005,2023-11-04,12,18,733.482,428,1,1,1,111,Lost Customers,New Customers
+SM-20320,2024-10-12,15,45,75129.1,85,3,2,5,325,Need Attention,Loyal
+SM-20905,2023-05-03,3,18,3129.12,613,1,1,2,112,Lost Customers,New Customers
+SM-20950,2024-12-05,37,68,16822.6,31,5,5,5,555,Champions,Cannot Lose Them
+SN-20560,2024-09-10,18,45,5581.25,117,2,3,3,233,Hibernating Customers,Need Attention
+SN-20710,2024-10-12,21,57,9383.88,85,3,3,4,334,Need Attention,Loyal
+SO-20335,2024-12-01,18,45,7807.73,35,4,3,3,433,Potential Loyalist,At Risk
+SP-20545,2024-02-06,18,30,3918.26,334,1,3,2,132,Hibernating Customers,Promising
+SP-20620,2024-11-13,27,72,16321,53,4,5,5,455,Champions,At Risk
+SP-20650,2023-12-09,27,45,5617.31,393,1,5,3,153,At Risk,Loyal
+SP-20860,2024-10-12,30,72,12848.8,85,3,5,5,355,Loyal,Loyal
+SP-20920,2024-10-21,18,42,11972.1,76,3,3,4,334,Need Attention,Loyal
+SR-20425,2024-12-22,15,27,9700.44,14,5,2,4,524,Promising,At Risk
+SR-20740,2024-06-17,24,36,13037.7,202,2,4,5,245,At Risk,Loyal
+SS-20140,2024-12-15,24,63,3972.08,21,5,4,2,542,Potential Loyalist,At Risk
+SS-20410,2024-09-11,18,36,9170.42,116,2,3,4,234,At Risk,Need Attention
+SS-20515,2023-08-26,9,18,1840.2,498,1,1,1,111,Lost Customers,New Customers
+SS-20590,2023-10-24,18,27,1255.47,439,1,3,1,131,Lost Customers,Promising
+SS-20875,2024-09-01,15,45,2893.91,126,2,2,2,222,Hibernating Customers,Potential Loyalist
+ST-20530,2024-08-27,21,36,1300.02,131,2,3,1,231,Hibernating Customers,Potential Loyalist
+SU-20665,2024-12-10,21,54,7786.09,26,5,3,3,533,Potential Loyalist,At Risk
+SV-20365,2024-09-20,30,96,34412.8,107,3,5,5,355,Loyal,Loyal
+SV-20785,2024-02-13,27,75,12315.9,327,1,5,4,154,Cannot Lose Them,Champions
+SV-20815,2024-10-15,12,18,3813.27,82,3,1,2,312,About To Sleep,About To Sleep
+SV-20935,2024-12-28,24,39,5710.47,8,5,4,3,543,Loyal,At Risk
+SW-20245,2024-10-10,21,30,3255.23,87,3,3,2,332,Hibernating Customers,Hibernating Customers
+SW-20275,2024-11-30,18,21,5899.95,36,4,3,3,433,Potential Loyalist,About To Sleep
+SW-20350,2024-07-21,9,18,3057.13,168,2,1,2,212,Hibernating Customers,New Customers
+SW-20455,2024-07-21,21,27,8764.63,168,2,3,4,234,At Risk,Promising
+SW-20755,2023-07-14,6,24,2276.09,541,1,1,1,111,Lost Customers,Promising
+SZ-20035,2024-11-25,33,60,10876,41,4,5,4,454,Champions,At Risk
+TA-21385,2024-10-22,12,30,43786.9,75,3,1,5,315,Promising,Need Attention
+TB-21055,2024-09-02,15,54,4403.64,125,2,2,2,222,Hibernating Customers,Potential Loyalist
+TB-21175,2024-11-02,12,33,10767.9,64,3,1,4,314,Promising,Need Attention
+TB-21190,2024-11-11,12,12,2448.52,55,4,1,1,411,New Customers,Hibernating Customers
+TB-21250,2024-01-15,21,57,4807.13,356,1,3,2,132,Hibernating Customers,Potential Loyalist
+TB-21280,2023-05-26,18,33,6595.35,590,1,3,3,133,At Risk,Potential Loyalist
+TB-21355,2024-08-06,15,39,2502.98,152,2,2,1,221,About To Sleep,Potential Loyalist
+TB-21400,2024-06-11,21,51,27402,208,2,3,5,235,At Risk,Champions
+TB-21520,2024-09-14,27,60,14212.5,113,2,5,5,255,At Risk,Champions
+TB-21595,2024-03-20,15,21,4162.68,291,1,2,2,122,Hibernating Customers,New Customers
+TB-21625,2024-11-30,27,45,8393,36,4,5,4,454,Champions,At Risk
+TC-20980,2023-11-26,15,36,57156.7,406,1,2,5,125,At Risk,Need Attention
+TC-21145,2024-09-15,3,12,3114.78,112,2,1,2,212,Hibernating Customers,New Customers
+TC-21295,2024-12-03,24,48,12800.4,33,4,4,4,444,Loyal,At Risk
+TC-21475,2024-07-30,27,33,3734.93,159,2,5,2,252,At Risk,Potential Loyalist
+TC-21535,2024-12-26,21,30,2227.67,10,5,3,1,531,Potential Loyalist,Lost Customers
+TD-20995,2024-11-23,27,48,4303.64,43,4,5,2,452,Potential Loyalist,At Risk
+TG-21310,2024-01-27,15,27,9175.12,344,1,2,4,124,At Risk,Promising
+TG-21640,2024-09-07,12,30,6223.98,120,2,1,3,213,About To Sleep,Potential Loyalist
+TH-21100,2024-01-20,15,21,7268.47,351,1,2,3,123,Hibernating Customers,Promising
+TH-21115,2024-11-02,12,27,8828.32,64,3,1,4,314,Promising,Need Attention
+TH-21235,2024-09-04,24,39,3066.6,123,2,4,2,242,At Risk,Potential Loyalist
+TH-21550,2024-10-19,21,39,12702.3,78,3,3,4,334,Need Attention,Need Attention
+TM-21010,2024-09-18,24,57,8865.68,109,2,4,4,244,At Risk,Champions
+TM-21490,2024-08-22,9,12,3284.03,136,2,1,2,212,Hibernating Customers,New Customers
+TN-21040,2024-10-01,21,36,9390.66,96,3,3,4,334,Need Attention,Need Attention
+TP-21130,2024-12-22,27,48,13362.2,14,5,5,5,555,Champions,At Risk
+TP-21415,2024-09-17,15,30,15987,110,2,2,5,225,At Risk,Promising
+TP-21565,2024-01-14,12,30,5809.92,357,1,1,3,113,Cannot Lose Them,Promising
+TR-21325,2024-06-20,15,21,2027.83,199,2,2,1,221,About To Sleep,New Customers
+TS-21085,2024-01-07,6,6,14.499,364,1,1,1,111,Lost Customers,New Customers
+TS-21160,2023-08-13,18,51,6490.87,511,1,3,3,133,At Risk,Loyal
+TS-21205,2024-06-15,21,57,16113.3,204,2,3,5,235,At Risk,Champions
+TS-21340,2024-05-18,15,36,2924.35,232,2,2,2,222,Hibernating Customers,Potential Loyalist
+TS-21370,2024-11-24,18,45,35675.3,42,4,3,5,435,Loyal,At Risk
+TS-21430,2024-07-11,15,21,6162.42,178,2,2,3,223,Hibernating Customers,Promising
+TS-21505,2024-12-19,18,42,6729.82,17,5,3,3,533,Potential Loyalist,At Risk
+TS-21610,2024-11-05,21,33,8461.27,61,3,3,4,334,Need Attention,Need Attention
+TS-21655,2024-05-06,15,42,10104.3,244,1,2,4,124,At Risk,Champions
+TT-21070,2024-11-29,21,42,14746.8,37,4,3,5,435,Loyal,At Risk
+TT-21220,2024-06-30,24,45,4281.13,189,2,4,2,242,At Risk,Potential Loyalist
+TT-21265,2023-11-19,9,9,1318.5,413,1,1,1,111,Lost Customers,New Customers
+TT-21460,2024-12-18,21,42,16094.4,18,5,3,5,535,Need Attention,At Risk
+TW-21025,2024-10-27,21,36,15836.5,70,3,3,5,335,Loyal,Loyal
+TZ-21580,2024-12-04,15,35,5649.52,32,5,2,3,523,Promising,At Risk
+VB-21745,2024-11-06,18,30,6016.79,60,3,3,3,333,Potential Loyalist,Potential Loyalist
+VD-21670,2023-05-28,18,48,19326.8,588,1,3,5,135,At Risk,Champions
+VF-21715,2024-12-17,15,33,2543.83,19,5,2,1,521,Promising,Lost Customers
+VG-21790,2024-07-29,18,24,2538.03,160,2,3,1,231,Hibernating Customers,New Customers
+VG-21805,2024-03-19,15,18,1282.12,292,1,2,1,121,Lost Customers,New Customers
+VM-21685,2024-11-06,21,36,7364.6,60,3,3,3,333,Potential Loyalist,Potential Loyalist
+VM-21835,2024-09-04,15,24,1142.07,123,2,2,1,221,About To Sleep,New Customers
+VP-21730,2024-11-30,9,15,2981.71,36,4,1,2,412,New Customers,Hibernating Customers
+VP-21760,2024-10-16,21,42,10081.6,81,3,3,4,334,Need Attention,Loyal
+VS-21820,2024-05-23,12,24,3167.94,227,2,1,2,212,Hibernating Customers,New Customers
+VT-21700,2022-04-05,6,27,5209.79,1006,1,1,3,113,Cannot Lose Them,Promising
+VW-21775,2024-12-02,30,54,18402.1,34,4,5,5,455,Champions,At Risk
+WB-21850,2024-12-10,34,115,18647.5,26,5,5,5,555,Champions,Cannot Lose Them
+XP-21865,2024-11-17,34,90,7252.47,49,4,5,3,453,Potential Loyalist,At Risk
+YC-21895,2024-12-26,15,24,16363,10,5,2,5,525,Promising,At Risk
+YS-21880,2024-12-21,24,36,20161.3,15,5,4,5,545,Champions,At Risk
+ZC-21910,2024-11-06,39,93,24077.1,60,3,5,5,355,Loyal,Loyal
+ZD-21925,2024-06-11,15,27,4481.83,208,2,2,2,222,Hibernating Customers,New Customers

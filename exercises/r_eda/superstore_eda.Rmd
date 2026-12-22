@@ -1,0 +1,175 @@
+---
+title: "Sample Superstore (2024 edition): exploratory analysis in R"
+author: "Doris Lee"
+date: "Written 7 November 2024, revised December 2026"
+output:
+  github_document:
+    toc: true
+    html_preview: false
+---
+
+An early exercise from the project: a first look in R at the 2024 edition of Tableau's Sample Superstore, before the team received its own dataset. The sections follow the original notebook, translated. Three mistakes are fixed, and each fix is shown next to the original behaviour; [What was fixed](#what-was-fixed) lists them.
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(message = FALSE, warning = FALSE, dpi = 150, fig.width = 8, fig.height = 4.5, fig.path = "figures/")
+palette <- c("#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac")
+```
+
+## Data
+
+The file is kept in `data/exercises/`. The original read it from an absolute path on one laptop.
+
+```{r data}
+library(dplyr)
+library(ggplot2)
+library(knitr)
+
+df <- read.csv("../../data/exercises/superstore_us_2024.csv")
+dim(df)
+summary(df[c("Sales", "Quantity", "Discount", "Profit")])
+```
+
+## Categorical variables
+
+```{r categorical}
+categorical_vars <- c("Ship.Mode", "Segment", "Country.Region", "Region", "Category", "Sub.Category")
+
+category_summary <- lapply(categorical_vars, function(var) {
+  data.frame(
+    Variable = var,
+    Category = names(table(df[[var]])),
+    Count = as.numeric(table(df[[var]]))
+  )
+}) %>%
+  bind_rows() %>%
+  arrange(Variable)
+
+kable(category_summary)
+```
+
+## Category vs segment
+
+```{r category-segment}
+ggplot(df, aes(x = Category, fill = Segment)) +
+  geom_bar(position = "stack", width = 0.6) +
+  scale_fill_manual(values = palette) +
+  labs(title = "Order lines by category and customer segment", x = NULL, y = "Order lines") +
+  theme_minimal()
+```
+
+## Region vs sales, discount and profit
+
+Profit has a meaningful zero, so it gets a diverging scale centred on 0: red for losses, blue for profits, grey near zero. Colours are capped at ±1,000 so that a few extreme lines do not wash out the rest.
+
+```{r region-sales}
+ggplot(df, aes(x = Region, y = Sales, size = Discount, colour = Profit)) +
+  geom_jitter(width = 0.25, height = 0, alpha = 0.6) +
+  scale_size_continuous(name = "Discount", range = c(0.5, 5)) +
+  scale_colour_gradient2(
+    name = "Profit", low = "#ec4647", mid = "#d9d9d9", high = "#257de0", midpoint = 0,
+    limits = c(-1000, 1000), oob = scales::squish
+  ) +
+  scale_y_log10(labels = scales::comma) +
+  labs(title = "Sales of each order line by region", subtitle = "Sales on a log scale; size shows the discount, colour the profit", x = NULL, y = "Sales") +
+  theme_minimal()
+```
+
+A table says the same more precisely: the Central region gives the deepest discounts and earns the thinnest margin.
+
+```{r region-table}
+df %>%
+  group_by(Region) %>%
+  summarise(lines = n(), sales = sum(Sales), profit = sum(Profit), mean_discount = mean(Discount)) %>%
+  mutate(margin = profit / sales) %>%
+  kable(digits = 3, format.args = list(big.mark = ","))
+```
+
+## Ship mode vs region
+
+```{r shipmode-region}
+ggplot(df, aes(x = Region, fill = Ship.Mode)) +
+  geom_bar(position = "dodge", width = 0.7) +
+  scale_fill_manual(values = palette, name = "Ship mode") +
+  labs(title = "Order lines by region and ship mode", x = NULL, y = "Order lines") +
+  theme_minimal()
+```
+
+## Sub-category vs ship mode
+
+```{r subcategory-shipmode, fig.height = 5}
+ggplot(df, aes(x = Sub.Category, fill = Ship.Mode)) +
+  geom_bar(position = "fill", width = 0.7) +
+  scale_fill_manual(values = palette, name = "Ship mode") +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Ship mode mix within each sub-category", x = NULL, y = "Share of order lines") +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+```
+
+## Sales vs discount vs profit
+
+```{r pairs, fig.height = 6}
+library(GGally)
+ggpairs(df, columns = c("Sales", "Discount", "Profit"), title = "Sales, discount and profit")
+```
+
+Sales and profit move together (r = `r round(cor(df$Sales, df$Profit), 2)`). Discount and profit move apart (r = `r round(cor(df$Discount, df$Profit), 2)`): deeper discounts go with lower profit.
+
+## Days to ship
+
+The original computed shipping time as `as.Date(df$Ship.Date) - as.Date(df$Order.Date)`. The dates in this file are written month/day/year, and `as.Date` without a format tries year-month-day, so "1/7/2021" becomes 20 July of the year 1:
+
+```{r date-bug}
+head(df$Order.Date, 3)
+as.Date("1/7/2021")
+as.Date("1/7/2021", format = "%m/%d/%Y")
+```
+
+The original therefore produced mostly missing values, and the rest were wrong:
+
+```{r ship-days}
+original <- as.numeric(as.Date(df$Ship.Date) - as.Date(df$Order.Date))
+
+df$Order.Date <- as.Date(df$Order.Date, format = "%m/%d/%Y")
+df$Ship.Date <- as.Date(df$Ship.Date, format = "%m/%d/%Y")
+df$Ship_Days <- as.numeric(df$Ship.Date - df$Order.Date)
+
+c(
+  rows = nrow(df),
+  missing_in_original = sum(is.na(original)),
+  original_equal_to_correct = sum(original == df$Ship_Days, na.rm = TRUE)
+)
+range(original, na.rm = TRUE)
+range(df$Ship_Days)
+
+df %>%
+  group_by(Ship.Mode) %>%
+  summarise(lines = n(), mean_days = mean(Ship_Days), min_days = min(Ship_Days), max_days = max(Ship_Days)) %>%
+  arrange(mean_days) %>%
+  kable(digits = 2)
+```
+
+The original plot also set `scale_y_continuous(limits = c(-1000, 1000))`. In ggplot2 that removes every point outside the limits before drawing, with only a warning; here `r sum(abs(df$Profit) > 1000)` lines. `coord_cartesian()` zooms the view and keeps all the data.
+
+```{r ship-days-profit}
+ggplot(df, aes(x = Ship_Days, y = Profit)) +
+  geom_jitter(width = 0.15, height = 0, alpha = 0.25, size = 1, colour = "#257de0") +
+  coord_cartesian(ylim = c(-1000, 1000)) +
+  scale_x_continuous(breaks = 0:11) +
+  labs(
+    title = "Days to ship vs profit",
+    subtitle = paste0("View limited to profits between -1,000 and 1,000 (", sum(abs(df$Profit) > 1000), " lines lie outside)"),
+    x = "Days to ship", y = "Profit"
+  ) +
+  theme_minimal()
+```
+
+Shipping time depends on the ship mode (table above) and shows no relation to profit (r = `r round(cor(df$Ship_Days, df$Profit), 3)`).
+
+## What was fixed
+
+1. **Dates.** `as.Date()` now gets the file's format, `"%m/%d/%Y"`. Before, `r sum(is.na(original))` of `r nrow(df)` shipping times were missing and only `r sum(original == df$Ship_Days, na.rm = TRUE)` of the rest were right. Correct shipping times run from 0 to `r max(df$Ship_Days)` days, not up to `r max(original, na.rm = TRUE)`.
+2. **Axis limits.** `coord_cartesian()` replaces `scale_y_continuous(limits = ...)`, which silently dropped `r sum(abs(df$Profit) > 1000)` lines.
+3. **Profit colours.** A diverging scale centred on zero replaces the blue-to-red gradient, which coloured break-even lines an arbitrary purple.
+
+Also changed: the absolute file path is now relative to the repository, the author field shows a name instead of a student number, and the comments are in English.
